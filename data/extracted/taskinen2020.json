@@ -1,85 +1,85 @@
 {
  "study": "taskinen2020",
  "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
- "date": "2026-12-27",
- "prompt_sha256": "b2a6a077e099",
+ "date": "2026-12-28",
+ "prompt_sha256": "8e2b5c70f608",
  "quotes_not_found_first_try": 0,
  "passages": [
   {
    "dimension": "H",
-   "summary": "The authors use the enemy-mediated competition version of the hypothesis: introduced species gain because natural enemies affect them less than their native competitors.",
+   "summary": "The authors take the hypothesis to claim that invaders lose parasites during the invasion and so gain an advantage over native competitors.",
+   "quote": "Enemy Release Hypothesis (Elton, 1958) suggests that invasive species should lose parasites during the invasion process, which should lead to a lower parasite load in the new, introduced range, benefitting the invaders in competition against the local, native competitors.",
+   "pdf_page": 7
+  },
+  {
+   "dimension": "H",
+   "summary": "The mechanism examined is enemy-mediated competitive release: natives suffer more from enemies than the invaders they compete with.",
    "quote": "introduced species should benefit from enemy-mediated competitive release because they are less likely to be affected by natural enemies than their native competitors",
    "pdf_page": 7
   },
   {
    "dimension": "H",
-   "summary": "Specific prediction tested: invasive bivalves have, on average, fewer parasite species and lower prevalence than native bivalves.",
+   "summary": "The exact prediction is that invasive bivalves have fewer parasite species and lower prevalence than native ones.",
    "quote": "Our hypothesis was that the invasive bivalves would have, on average, fewer parasite species and lower prevalence of infection than the native ones.",
    "pdf_page": 3
   },
   {
-   "dimension": "H",
-   "summary": "Stated prerequisite: competitive release requires that parasites actually harm their hosts.",
-   "quote": "A prerequisite of enemy-mediated competitive release is that parasitism is a cost, i.e., parasites must be harmful.",
-   "pdf_page": 7
-  },
-  {
    "dimension": "O",
-   "summary": "The comparison is between native and invasive bivalves living together at the same site, so that both are exposed to the same parasites.",
-   "quote": "sites where at least one native and one invasive bivalve species are living in sympatry, in the same particular site, to ensure that they are exposed to same parasites",
+   "summary": "Native and invasive bivalves living at the same site are compared in parasite richness and in summed prevalence.",
+   "quote": "the aim of this study was to compare parasite pressure in sympatric populations of native and invasive bivalves, i.e. within-site differences in parasite species richness and summed prevalence of infection",
    "pdf_page": 3
   },
   {
    "dimension": "O",
-   "summary": "Parasite pressure is measured as the number of parasite taxa and the sum of the prevalences of all parasite taxa per host species.",
-   "quote": "We used parasite taxa richness (number of parasite taxa) and sum of prevalences (sum of the prevalence of all parasite taxa for each host species) as the response variables",
-   "pdf_page": 5
+   "summary": "The number of parasites per host was not analysed, only whether each animal was infected.",
+   "quote": "in the present analyses, only presence-absence data were used (prevalence of infection, i.e. the proportion of infected individuals)",
+   "pdf_page": 4
   },
   {
    "dimension": "O",
-   "summary": "Site averages for the native and the invasive group are compared within sites with a t-test, without separating the species inside each group.",
-   "quote": "averages were used in a t-test to analyse within-site differences in the mean average parasite taxa richness and summed prevalences between the native and invasive bivalves.",
+   "summary": "Ciliates were not recorded at one of the eight sites because its samples had been frozen.",
+   "quote": "ciliate parasites were not recorded for Lake Võrtsjärv since the bivalves from this lake were stored frozen.",
    "pdf_page": 5
   },
   {
    "dimension": "C",
-   "summary": "Samples came from eight waterbodies, one in Estonia and seven in Poland, collected between May and July in 2017-2018.",
-   "quote": "samples were collected from eight waterbodies, of which one was in Estonia and seven in Poland, between May and July during 2017–2018",
+   "summary": "The bivalves come from eight freshwater bodies in Estonia and Poland, sampled in 2017 and 2018.",
+   "quote": "Bivalve samples were collected from eight waterbodies, of which one was in Estonia and seven in Poland, between May and July during 2017–2018",
    "pdf_page": 3
   },
   {
    "dimension": "C",
-   "summary": "Dreissena polymorpha brought at least two of its own specific parasites to Europe, so it was not released from these enemies.",
-   "quote": "meaning that D. polymorpha was not released from these two enemies during the invasion process.",
+   "summary": "The target of 30 animals per species and site was not always reached.",
+   "quote": "even though the aim was to collect and study 30 individuals per bivalve species per site, this was not always possible",
+   "pdf_page": 5
+  },
+  {
+   "dimension": "C",
+   "summary": "The zebra mussel brought at least two of its own trematodes to Europe, so it did not escape all its original parasites.",
+   "quote": "at least B. polymorphus and P. macrocotyle were brought to Europe by D. polymorpha—they did not jump to D. polymorpha from native mussels—meaning that D. polymorpha was not released from these two enemies during the invasion process.",
    "pdf_page": 8
   },
   {
-   "dimension": "C",
-   "summary": "The invasive species differ strongly: C. fluminea had no parasites, while S. woodiana had considerably high parasite values at two sites.",
+   "dimension": "E",
+   "summary": "Native bivalves carried on average 2.3 times as many parasite taxa per site as invasive ones.",
+   "quote": "Mean (± s.e.) average parasite taxa richness over the eight study sites was 2.3 times higher for the native than for the invasive bivalves (4.8 ± 0.5 vs. 2.1 ± 0.6 taxa",
+   "pdf_page": 6
+  },
+  {
+   "dimension": "E",
+   "summary": "Summed prevalence was 2.4 times higher in native than in invasive bivalves.",
+   "quote": "the mean (± s.e.) average summed prevalence of infections of different parasites over the eight study sites was 2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24",
+   "pdf_page": 6
+  },
+  {
+   "dimension": "E",
+   "summary": "The invaders differ strongly: the Asian clam had no parasites, while the Chinese pond mussel had high values at some sites.",
    "quote": "variation between the invasive species was also large, from not-a-single-parasite in the Asia clam C. fluminea to considerably high values of parasite parameters in the Chinese pond mussel S. woodiana",
    "pdf_page": 8
   },
   {
    "dimension": "E",
-   "summary": "Mean site-level parasite taxa richness was 2.3 times higher in native than in invasive bivalves, a significant difference.",
-   "quote": "2.3 times higher for the native than for the invasive bivalves (4.8 ± 0.5 vs. 2.1 ± 0.6 taxa; range 3–7 and 0–5 taxa, respectively)",
-   "pdf_page": 6
-  },
-  {
-   "dimension": "E",
-   "summary": "Mean site-level summed prevalence was 2.4 times higher in native than in invasive bivalves; the difference was just below the significance threshold (p = 0.049).",
-   "quote": "2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24 %, range 43-264 and 0-170 %, respectively)",
-   "pdf_page": 6
-  },
-  {
-   "dimension": "E",
-   "summary": "No parasites were found in C. fluminea, which the authors read as strong support for a parasite benefit in competition with native bivalves.",
-   "quote": "complete absence of parasites in C. fluminea was striking (Suppl. Table 3, 4) and strongly supports the view of parasite benefit for C. fluminea when competing with native bivalves.",
-   "pdf_page": 8
-  },
-  {
-   "dimension": "E",
-   "summary": "The authors conclude that the results support the hypothesis and that invasive bivalves benefit from lower parasite pressure than sympatric natives.",
+   "summary": "The authors conclude that their results support the hypothesis.",
    "quote": "the results support the Enemy Release Hypothesis and the view that the invasive bivalves benefit from a lower parasite pressure than the sympatric populations of native species.",
    "pdf_page": 7
   }
@@ -89,46 +89,21 @@
    "comparison": "neighbours",
    "release": "total burden",
    "measure": "richness",
-   "result": "Within-site mean parasite taxa richness: native 4.8 ± 0.5 vs. invasive 2.1 ± 0.6 taxa (mean ± s.e.); paired t-test, n = 8 sites, t = 3.703, df = 7, p = 0.008.",
+   "result": "Mean parasite taxa per site: 4.8 ± 0.5 in native vs. 2.1 ± 0.6 in invasive bivalves (paired t-test, n = 8 sites, t = 3.703, df = 7, p = 0.008).",
+   "note": "Repeated per bivalve species with all sites combined, the result is the same: 8.2 ± 0.9 taxa in native vs. 3.7 ± 1.9 in invasive species (t = 2.553, df = 6, p = 0.043). By invader: S. woodiana 6 taxa, D. polymorpha 5, C. fluminea 0.",
    "verdict": "support",
-   "quote": "difference being statistically significant (paired t test, n = 8, t = 3.703, df = 7, p = 0.008)",
+   "quote": "Mean (± s.e.) average parasite taxa richness over the eight study sites was 2.3 times higher for the native than for the invasive bivalves (4.8 ± 0.5 vs. 2.1 ± 0.6 taxa",
    "pdf_page": 6
   },
   {
    "comparison": "neighbours",
    "release": "total burden",
    "measure": "prevalence",
-   "result": "Within-site mean summed prevalence of all parasite taxa: native 151 ± 27 % vs. invasive 64 ± 24 % (mean ± s.e.); paired t-test, n = 8 sites, t = 2.378, p = 0.049.",
+   "result": "Mean summed prevalence per site: 151 ± 27 % in native vs. 64 ± 24 % in invasive bivalves (paired t-test, n = 8 sites, t = 2.378, p = 0.049).",
+   "note": "Comparisons of single parasite taxa within sites frequently also showed higher prevalence in the native species. This differs for D. polymorpha in the Szeszupa River, where P. macrocotyle and the ciliate Conchophthirus were not more prevalent in the natives.",
    "verdict": "support",
-   "quote": "2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24 %, range 43-264 and 0-170 %, respectively)",
+   "quote": "the mean (± s.e.) average summed prevalence of infections of different parasites over the eight study sites was 2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24",
    "pdf_page": 6
-  },
-  {
-   "comparison": "neighbours",
-   "release": "total burden",
-   "measure": "richness",
-   "result": "Total parasite taxa per bivalve species, all sites combined: native 8.2 ± 0.9 (5 species) vs. invasive 3.7 ± 1.9 (3 species) (mean ± s.e.); t-test, t = 2.553, df = 6, p = 0.043.",
-   "verdict": "support",
-   "quote": "8.2 ± 0.9 and 3.7±1.9, respectively, the difference being statistically significant (t-test, t = 2.553, df = 6, p = 0.043)",
-   "pdf_page": 6
-  },
-  {
-   "comparison": "home",
-   "release": "original enemies lost",
-   "measure": "richness",
-   "result": "C. fluminea: 0 parasite taxa in 85 individuals from two sites, against literature reports from its original range of Phyllodistomum mingensis, five species of Echinostoma and seven species of Aspidogastrea. No statistical test.",
-   "verdict": "support",
-   "quote": "In its original range, C. fluminea has been reported to host Phyllodistomum mingensis (Tang, 1985), five species of Echinostoma (Keeler and Huffman 2009) and seven species of",
-   "pdf_page": 8
-  },
-  {
-   "comparison": "home",
-   "release": "original enemies lost",
-   "measure": "richness",
-   "result": "D. polymorpha: at least two original specific trematodes (B. polymorphus and P. macrocotyle) are still present in Europe. The number of parasites in the native range is not given and there is no statistical test.",
-   "verdict": "neutral",
-   "quote": "So, at least B. polymorphus and P. macrocotyle were brought to Europe by D. polymorpha",
-   "pdf_page": 8
   }
  ],
  "rejected": []

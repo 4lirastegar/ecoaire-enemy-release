@@ -1,0 +1,69 @@
+{
+ "hypothesis": {
+  "name": "Enemy release hypothesis",
+  "source": "https://v2020.hi-knowledge.org/invasion-biology/",
+  "annotations": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Enemy_release.xlsx"
+ },
+ "studies": {
+  "pettersen2016": {
+   "short": "Pettersen et al. 2016",
+   "title": "Gyrodactylus spp. diversity in native and introduced minnow (Phoxinus phoxinus) populations: no support for “the enemy release” hypothesis",
+   "authors": "Pettersen RA, Østbye K, Holmen J, Vøllestad LA, Mo TA",
+   "journal": "Parasites & Vectors 9:51",
+   "year": 2016,
+   "doi": "10.1186/s13071-016-1306-y",
+   "mirror": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730603/",
+   "licence": "CC BY 4.0",
+   "file": "13071_2016_Article_1306.pdf",
+   "page_offset": 0,
+   "organism": "Eurasian minnow",
+   "hik": {
+    "listed": true,
+    "sub_hypothesis": "HAI",
+    "label": "Undecided",
+    "row": 256
+   },
+   "overall": "neutral",
+   "overall_note": "Species richness contradicts the hypothesis, parasite abundance points towards it."
+  },
+  "sheath2015": {
+   "short": "Sheath et al. 2015",
+   "title": "Parasites of non-native freshwater fishes introduced into England and Wales suggest enemy release and parasite acquisition",
+   "authors": "Sheath DJ, Williams CF, Reading AJ, Britton JR",
+   "journal": "Biological Invasions 17:2235–2246",
+   "year": 2015,
+   "doi": "10.1007/s10530-015-0857-8",
+   "mirror": "https://eprints.bournemouth.ac.uk/22885/",
+   "licence": "CC BY 4.0",
+   "file": "BIOL INV.10.1007_s10530-015-0857-8.pdf",
+   "page_offset": 2234,
+   "organism": "Seven non-native fishes",
+   "hik": {
+    "listed": true,
+    "sub_hypothesis": "HAI",
+    "label": "Supported",
+    "row": 241
+   },
+   "overall": "neutral",
+   "overall_note": "Most original parasites were lost, but total parasite numbers were not shown to differ from home or from native neighbours."
+  },
+  "taskinen2020": {
+   "short": "Taskinen et al. 2020",
+   "title": "Parasites in sympatric populations of native and invasive freshwater bivalves",
+   "authors": "Taskinen J, Urbańska M, Ercoli F, Andrzejewski W, Ożgo M, Deng B, Choo JM, Riccardi N",
+   "journal": "Hydrobiologia 848:3167–3178 (issue 2021)",
+   "year": 2020,
+   "doi": "10.1007/s10750-020-04284-0",
+   "mirror": "https://dspace.emu.ee/items/766470c3-755f-4c98-ab39-8c7b76f5aa6e",
+   "licence": "CC BY 4.0",
+   "file": "Parasites in sympatric populations.pdf",
+   "page_offset": 3166,
+   "organism": "Freshwater mussels and clams",
+   "hik": {
+    "listed": false
+   },
+   "overall": "support",
+   "overall_note": "Invaders carried fewer parasite taxa and a lower summed prevalence than native neighbours."
+  }
+ }
+}

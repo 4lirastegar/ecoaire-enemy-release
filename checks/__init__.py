@@ -1,1 +1,1 @@
-"""Checks of the reference data against the papers."""
+"""Checks of the website data against the papers."""

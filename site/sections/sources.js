@@ -19,13 +19,14 @@ function passage(id) {
     <h3>${esc(claim.summary)}</h3>
     <blockquote>“${esc(claim.quote)}”</blockquote>
     ${page(id, `${study.short}, page ${claim.page}, with the quote marked`)}
-    <p>${esc(study.short)}, page ${claim.page}${inFile}. ${esc(claim.locator)}.
+    <p>${esc(study.short)}, page ${claim.page}${inFile}.
+      ${claim.source === "extraction" ? "" : "The extraction missed this passage; it was added in the review."}
       <a href="${esc(study.mirror)}" target="_blank" rel="noopener">Open the paper</a></p>
   </article>`;
 }
 
-function numbers({ result, caveat }) {
-  return `<p class="numbers">${esc(result)}</p>${caveat ? `<p><b>Take care.</b> ${esc(caveat)}</p>` : ""}`;
+function numbers({ result, note, caveat }) {
+  return `<p class="numbers">${esc(result)}</p>${note ? `<p>${esc(note)}</p>` : ""}${caveat ? `<p><b>Take care.</b> ${esc(caveat)}</p>` : ""}`;
 }
 
 /** Scroll every page picture to its first marked line. */

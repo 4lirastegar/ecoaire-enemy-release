@@ -68,345 +68,510 @@
  },
  "claims": [
   {
-   "id": "P-H1",
+   "id": "pettersen-1",
    "study": "pettersen2016",
+   "source": "extraction",
    "dimension": "H",
-   "summary": "Introduced species lose some of their natural enemies in the new environment.",
-   "quote": "introduced species lose some of their natural enemies such as pathogens and parasites in the new environment",
-   "page": 2,
+   "summary": "The authors take the hypothesis to claim that introduced species lose some of their natural enemies in the new environment.",
+   "quote": "The “enemy release hypothesis” (ERH) states that introduced species lose some of their natural enemies such as pathogens and parasites in the new environment [26, 27].",
    "pdf_page": 2,
-   "locator": "Background",
-   "human_check": "pending"
+   "page": 2,
+   "checked_by_a_person": false
   },
   {
-   "id": "P-H2",
+   "id": "pettersen-2",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "The prediction tested is about the number of parasite species: introduced hosts should carry fewer.",
+   "quote": "The “enemy release hypothesis” suggests that introduced species should harbour fewer parasite species than native species.",
+   "pdf_page": 8,
+   "page": 8,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-3",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "The opposite outcome is also considered: introduced populations may gain new parasites from resident hosts.",
+   "quote": "Alternatively, the number of parasites might increase in introduced populations compared to native populations by acquiring new parasites in the new environments from resident hosts [36, 37].",
+   "pdf_page": 2,
+   "page": 2,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-4",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Richness test: the diversity of Gyrodactylus species is compared between native and introduced populations of the same fish species.",
+   "quote": "First we tested if the diversity of Gyrodactylus species differed between native and introduced minnow populations.",
+   "pdf_page": 3,
+   "page": 3,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-5",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Prevalence and intensity tests: infection and parasite numbers are compared with all Gyrodactylus species pooled.",
+   "quote": "Then we tested for variation in prevalence (i.e. presence and absence) and intensity of Gyrodactylus (species pooled) between native and introduced minnow.",
+   "pdf_page": 3,
+   "page": 3,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-6",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Abundance test: parasites per host are compared only in populations where Gyrodactylus was found, so uninfected populations are left out.",
+   "quote": "The mean number of Gyrodactylus specimens per host was estimated for native and introduced minnow populations, using the minnow populations where Gyrodactylus spp. were observed (29 populations, 880 individuals).",
+   "pdf_page": 7,
+   "page": 7,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-7",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Parasites were counted only on the tail fin, which is assumed to represent the Gyrodactylus community of the whole fish.",
+   "quote": "Thus we here assume that parasite counts on the caudal fin are representative for the total Gyrodactylus spp. community.",
+   "pdf_page": 3,
+   "page": 3,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-8",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The sample covers 1278 minnows from 14 native and 29 introduced populations in Norway, caught in 1997–2003.",
+   "quote": "A total of 1278 minnow were randomly sampled from 43 populations (14 native; 29 introduced) during the years of 1997–2003, mainly during August and September (Fig. 1, Table 1).",
+   "pdf_page": 3,
+   "page": 3,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-9",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The two groups live in different settings: introduced populations are mainly in mountain areas above the upper marine limit, native ones below it.",
+   "quote": "The introduced minnow populations were mainly located in mountainous regions in southern Norway, and all above the upper marine limit [16].",
+   "pdf_page": 3,
+   "page": 3,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-10",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The source populations of the introduced minnows are unknown, so introduced populations cannot be compared directly with their sources.",
+   "quote": "However, the original sources of the introduced minnow populations are unknown, precluding a direct comparison between introduced and source populations.",
+   "pdf_page": 3,
+   "page": 3,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-11",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "Norway has few Gyrodactylus species on its fish compared with the rest of Europe.",
+   "quote": "The Gyrodactylus fauna in Norway is depauperate compared to the rest of Europe [22].",
+   "pdf_page": 2,
+   "page": 2,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-12",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Richness: the predicted mean number of Gyrodactylus species was four in both native and introduced populations.",
+   "quote": "the predicted mean number of Gyrodactylus species was 4 species both in the native (95 % confidence interval: 3.9-4.1) and the introduced populations (3.8-4.2).",
+   "pdf_page": 7,
+   "page": 7,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-13",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Prevalence: no significant difference was found between native and introduced minnows.",
+   "quote": "The prevalence did not differ between native and introduced minnows (χ21 = 4.252, P = 0.119)",
+   "pdf_page": 7,
+   "page": 7,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-14",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Abundance: introduced minnows carried about half as many Gyrodactylus per host as native minnows.",
+   "quote": "the mean number of Gyrodactylus individuals (all species) per host differed significantly between the native (0.64 ± 1.34, mean ± SD) and introduced (0.35 ± 1.58) minnow groups",
+   "pdf_page": 7,
+   "page": 7,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-15",
+   "study": "pettersen2016",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "The authors conclude that the unchanged species community gives no support to the hypothesis.",
+   "quote": "In this study it was observed that native and introduced minnow populations did not differ in their species community of Gyrodactylus spp., which lends no support to the enemy release hypothesis.",
+   "pdf_page": 10,
+   "page": 10,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-1",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "The authors take enemy release to mean that losing parasites helps non-native species establish and invade.",
+   "quote": "The ‘Enemy Release Hypothesis’ predicts that the parasite loss experienced by non-native species will enhance their ability to establish and invade",
+   "pdf_page": 2,
+   "page": 2236,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-2",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "Enemy release is examined together with two related ideas: parasite spill-over to native fish and spill-back of native parasites.",
+   "quote": "These outputs were then discussed in relation to enemy release, parasite spillover and parasite spillback processes.",
+   "pdf_page": 2,
+   "page": 2236,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-3",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "First test: parasite species and genera per population in the native range are compared with how many of those same parasites occur in England and Wales.",
+   "quote": "the first test compared the mean number of parasite species and genera per population for the non-native fishes in their native range versus the number of these parasite species and genera detected in their populations in the introduced range.",
+   "pdf_page": 4,
+   "page": 2238,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-4",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Second test: the same comparison between ranges, but counting all parasites in the introduced range, whatever their origin.",
+   "quote": "the same test was used, except the data for the introduced range used the mean number of all parasite species and genera recorded per population and fish species.",
+   "pdf_page": 5,
+   "page": 2239,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-5",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Third test: non-native fish are compared with native fish living in the same waters, by number of parasite species per population.",
+   "quote": "The null hypothesis was the sympatric native and nonnative fish species had equal numbers of parasites per population.",
+   "pdf_page": 5,
+   "page": 2239,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-6",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Only the presence of parasites was recorded, so the share of infected fish and the number of parasites per fish were not tested.",
+   "quote": "no data were tested on parasite prevalence or abundance in subsequent analyses.",
+   "pdf_page": 4,
+   "page": 2238,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-7",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Routine microscopy was used, which probably misses pathogens living inside cells, including one known from topmouth gudgeon.",
+   "quote": "these are unlikely to detect intra-cellular pathogens such as Sphaerothecum destruens that is hosted by P. parva",
+   "pdf_page": 9,
+   "page": 2243,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-8",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "Data for England and Wales come from Environment Agency parasite surveys of wild fish between 2005 and 2013.",
+   "quote": "freshwaters in the introduced range were collated from parasite surveys completed by the Environment Agency between 2005 and 2013",
+   "pdf_page": 4,
+   "page": 2238,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-9",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "Apart from one river population of bitterling, all sampled waters were lowland still waters.",
+   "quote": "With the exception of R. amarus from the River Great Ouse in Eastern England, the waters were all lentic sites located in lowland areas below 200 m altitude",
+   "pdf_page": 4,
+   "page": 2238,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-10",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The authors warn that few populations could be studied, which limited the power of the tests.",
+   "quote": "Some caution in these conclusions is warranted due to the relatively low numbers of populations that could be studied in England and Wales that limited the power of statistical tests.",
+   "pdf_page": 8,
+   "page": 2242,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-11",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The seven parasites shared by non-native and native fish were local generalists that the non-native fish had picked up after arrival.",
+   "quote": "these were all generalist parasites native to England and Wales that had been acquired by the non-native fish.",
+   "pdf_page": 6,
+   "page": 2240,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-12",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Few original parasites remained: only 8.5% of the native-range parasite species were also found in England and Wales.",
+   "quote": "only 8.5 % of the native parasite species recorded in both ranges",
+   "pdf_page": 5,
+   "page": 2239,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-13",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "When all parasites were counted, the numbers in the two ranges could not be shown to differ.",
+   "quote": "with L. delineatus omitted as an outlier the gradients of the regression lines were not significantly different to zero (species: b = 0.21, P = 0.34; genera: (b = 0.57, P = 0.19) or 1.0",
+   "pdf_page": 5,
+   "page": 2239,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-14",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Non-native and native fish in the same waters did not differ detectably in parasite species, but the confidence interval is very wide.",
+   "quote": "gradient of the regression line was not significantly different to zero (b = 0.51, P = 0.51) and 1.0 (95 % confidence intervals: -2.56 to 3.58) (Fig. 2), thus the null hypothesis was not rejected.",
+   "pdf_page": 6,
+   "page": 2240,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-15",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Sunbleak stood out from the other introduced fishes, with six parasite species in its single population in the introduced range.",
+   "quote": "L. delineatus were an extreme outlier due to their high number of parasites per population in the introduced range (6.0; Table 2).",
+   "pdf_page": 5,
+   "page": 2239,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "sheath-16",
+   "study": "sheath2015",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "The authors conclude cautiously that enemy release may partly explain the success of some of these fishes.",
+   "quote": "enemy release could provide some partial explanations for the survival and establishment success of some non-native fishes in England and Wales.",
+   "pdf_page": 9,
+   "page": 2243,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-1",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "The authors take the hypothesis to claim that invaders lose parasites during the invasion and so gain an advantage over native competitors.",
+   "quote": "Enemy Release Hypothesis (Elton, 1958) suggests that invasive species should lose parasites during the invasion process, which should lead to a lower parasite load in the new, introduced range, benefitting the invaders in competition against the local, native competitors.",
+   "pdf_page": 7,
+   "page": 3173,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-2",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "The mechanism examined is enemy-mediated competitive release: natives suffer more from enemies than the invaders they compete with.",
+   "quote": "introduced species should benefit from enemy-mediated competitive release because they are less likely to be affected by natural enemies than their native competitors",
+   "pdf_page": 7,
+   "page": 3173,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-3",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "H",
+   "summary": "The exact prediction is that invasive bivalves have fewer parasite species and lower prevalence than native ones.",
+   "quote": "Our hypothesis was that the invasive bivalves would have, on average, fewer parasite species and lower prevalence of infection than the native ones.",
+   "pdf_page": 3,
+   "page": 3169,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-4",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Native and invasive bivalves living at the same site are compared in parasite richness and in summed prevalence.",
+   "quote": "the aim of this study was to compare parasite pressure in sympatric populations of native and invasive bivalves, i.e. within-site differences in parasite species richness and summed prevalence of infection",
+   "pdf_page": 3,
+   "page": 3169,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-5",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "The number of parasites per host was not analysed, only whether each animal was infected.",
+   "quote": "in the present analyses, only presence-absence data were used (prevalence of infection, i.e. the proportion of infected individuals)",
+   "pdf_page": 4,
+   "page": 3170,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-6",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "O",
+   "summary": "Ciliates were not recorded at one of the eight sites because its samples had been frozen.",
+   "quote": "ciliate parasites were not recorded for Lake Võrtsjärv since the bivalves from this lake were stored frozen.",
+   "pdf_page": 5,
+   "page": 3171,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-7",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The bivalves come from eight freshwater bodies in Estonia and Poland, sampled in 2017 and 2018.",
+   "quote": "Bivalve samples were collected from eight waterbodies, of which one was in Estonia and seven in Poland, between May and July during 2017–2018",
+   "pdf_page": 3,
+   "page": 3169,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-8",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The target of 30 animals per species and site was not always reached.",
+   "quote": "even though the aim was to collect and study 30 individuals per bivalve species per site, this was not always possible",
+   "pdf_page": 5,
+   "page": 3171,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-9",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "C",
+   "summary": "The zebra mussel brought at least two of its own trematodes to Europe, so it did not escape all its original parasites.",
+   "quote": "at least B. polymorphus and P. macrocotyle were brought to Europe by D. polymorpha—they did not jump to D. polymorpha from native mussels—meaning that D. polymorpha was not released from these two enemies during the invasion process.",
+   "pdf_page": 8,
+   "page": 3174,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-10",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Native bivalves carried on average 2.3 times as many parasite taxa per site as invasive ones.",
+   "quote": "Mean (± s.e.) average parasite taxa richness over the eight study sites was 2.3 times higher for the native than for the invasive bivalves (4.8 ± 0.5 vs. 2.1 ± 0.6 taxa",
+   "pdf_page": 6,
+   "page": 3172,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-11",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "Summed prevalence was 2.4 times higher in native than in invasive bivalves.",
+   "quote": "the mean (± s.e.) average summed prevalence of infections of different parasites over the eight study sites was 2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24",
+   "pdf_page": 6,
+   "page": 3172,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-12",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "The invaders differ strongly: the Asian clam had no parasites, while the Chinese pond mussel had high values at some sites.",
+   "quote": "variation between the invasive species was also large, from not-a-single-parasite in the Asia clam C. fluminea to considerably high values of parasite parameters in the Chinese pond mussel S. woodiana",
+   "pdf_page": 8,
+   "page": 3174,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "taskinen-13",
+   "study": "taskinen2020",
+   "source": "extraction",
+   "dimension": "E",
+   "summary": "The authors conclude that their results support the hypothesis.",
+   "quote": "the results support the Enemy Release Hypothesis and the view that the invasive bivalves benefit from a lower parasite pressure than the sympatric populations of native species.",
+   "pdf_page": 7,
+   "page": 3173,
+   "checked_by_a_person": false
+  },
+  {
+   "id": "pettersen-added-1",
    "study": "pettersen2016",
    "dimension": "H",
    "summary": "That loss should free energy for growth and reproduction.",
    "quote": "This will provide a fitness advantage as less energy is used to respond to the parasites and more can be allocated to growth and reproduction",
-   "page": 2,
    "pdf_page": 2,
-   "locator": "Background",
-   "human_check": "pending"
+   "source": "added in review",
+   "page": 2,
+   "checked_by_a_person": false
   },
   {
-   "id": "P-O1",
-   "study": "pettersen2016",
-   "dimension": "O",
-   "summary": "Three measures: species diversity, prevalence and intensity, native vs introduced populations of one species.",
-   "quote": "we tested for variation in prevalence (i.e. presence and absence) and intensity of Gyrodactylus (species pooled) between native and introduced minnow",
-   "page": 3,
-   "pdf_page": 3,
-   "locator": "Background, aims",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-O2",
-   "study": "pettersen2016",
-   "dimension": "O",
-   "summary": "Only one parasite genus is counted, and only on the tail fin.",
-   "quote": "we here assume that parasite counts on the caudal fin are representative for the total Gyrodactylus spp. community",
-   "page": 3,
-   "pdf_page": 3,
-   "locator": "Methods, identification",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-C1",
-   "study": "pettersen2016",
-   "dimension": "C",
-   "summary": "43 Norwegian populations, 1278 fish, sampled 1997–2003.",
-   "quote": "A total of 1278 minnow were randomly sampled from 43 populations (14 native; 29 introduced) during the years of 1997–2003",
-   "page": 3,
-   "pdf_page": 3,
-   "locator": "Methods, study area",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-C2",
-   "study": "pettersen2016",
-   "dimension": "C",
-   "summary": "Source populations are unknown, so introduced fish are not compared with their actual origin.",
-   "quote": "the original sources of the introduced minnow populations are unknown, precluding a direct comparison between introduced and source populations",
-   "page": 3,
-   "pdf_page": 3,
-   "locator": "Methods, study area",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-E1",
-   "study": "pettersen2016",
-   "dimension": "E",
-   "summary": "Same predicted number of parasite species (four) in both groups.",
-   "quote": "the predicted mean number of Gyrodactylus species was 4 species both in the native (95 % confidence interval: 3.9-4.1) and the introduced populations (3.8-4.2)",
-   "page": 7,
-   "pdf_page": 7,
-   "locator": "Results, diversity and prevalence",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-E2",
-   "study": "pettersen2016",
-   "dimension": "E",
-   "summary": "No reported difference in the share of infected fish.",
-   "quote": "The prevalence did not differ between native and introduced minnows",
-   "page": 7,
-   "pdf_page": 7,
-   "locator": "Results, diversity and prevalence",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-E3",
-   "study": "pettersen2016",
-   "dimension": "E",
-   "summary": "Fewer parasites per fish in introduced populations.",
-   "quote": "the introduced group had a lower infection (Table 4)",
-   "page": 8,
-   "pdf_page": 8,
-   "locator": "Results; Table 4 on p. 9",
-   "human_check": "pending"
-  },
-  {
-   "id": "P-E4",
+   "id": "pettersen-added-2",
    "study": "pettersen2016",
    "dimension": "E",
    "summary": "The authors say the hypothesis may be imprecise because it usually looks only at presence or absence.",
    "quote": "may be imprecise as it usually only considers presence or absence of parasite species",
+   "pdf_page": 9,
+   "source": "added in review",
    "page": 9,
-   "pdf_page": 9,
-   "locator": "Discussion",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-H1",
-   "study": "sheath2015",
-   "dimension": "H",
-   "summary": "Losing parasites enhances the ability to establish and invade.",
-   "quote": "predicts that the parasite loss experienced by non-native species will enhance their ability to establish and invade",
-   "page": 2236,
-   "pdf_page": 2,
-   "locator": "Introduction",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-H2",
-   "study": "sheath2015",
-   "dimension": "H",
-   "summary": "Examined together with two related ideas: spill-over and spill-back.",
-   "quote": "These outputs were then discussed in relation to enemy release, parasite spillover and parasite spillback processes",
-   "page": 2236,
-   "pdf_page": 2,
-   "locator": "Introduction, objectives",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-O1",
-   "study": "sheath2015",
-   "dimension": "O",
-   "summary": "Test 1: how many of the native-range parasites are still present in England and Wales?",
-   "quote": "the number of these parasite species and genera detected in their populations in the introduced range",
-   "page": 2238,
-   "pdf_page": 4,
-   "locator": "Methods, data analyses",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-O2",
-   "study": "sheath2015",
-   "dimension": "O",
-   "summary": "Test 2: all parasites per population, whatever their origin.",
-   "quote": "the mean number of parasites per population between both ranges, irrespective of parasite origin",
-   "page": 2239,
-   "pdf_page": 5,
-   "locator": "Methods, data analyses (starts p. 2238)",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-O3",
-   "study": "sheath2015",
-   "dimension": "O",
-   "summary": "Test 3: non-native fish against native fish in the same water.",
-   "quote": "The null hypothesis was the sympatric native and non-native fish species had equal numbers of parasites per population",
-   "page": 2239,
-   "pdf_page": 5,
-   "locator": "Methods, data analyses",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-O4",
-   "study": "sheath2015",
-   "dimension": "O",
-   "summary": "Presence only: prevalence and abundance were not recorded.",
-   "quote": "the data recorded in these surveys was the presence of the parasites, but not their prevalence",
-   "page": 2238,
-   "pdf_page": 4,
-   "locator": "Methods, data collection",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-C1",
-   "study": "sheath2015",
-   "dimension": "C",
-   "summary": "Lowland still waters in England and Wales, with one river exception.",
-   "quote": "the waters were all lentic sites located in lowland areas below 200 m altitude",
-   "page": 2238,
-   "pdf_page": 4,
-   "locator": "Methods, data collection",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-C2",
-   "study": "sheath2015",
-   "dimension": "C",
-   "summary": "Few populations, which limits statistical power; the authors still consider their conclusions valid.",
-   "quote": "relatively low numbers of populations that could be studied in England and Wales that limited the power of statistical tests",
-   "page": 2242,
-   "pdf_page": 8,
-   "locator": "Discussion",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-E1",
-   "study": "sheath2015",
-   "dimension": "E",
-   "summary": "Only 8.5 % of the native-range parasite species were found in both ranges.",
-   "quote": "only 8.5 % of the native parasite species recorded in both ranges (Table 1)",
-   "page": 2239,
-   "pdf_page": 5,
-   "locator": "Results; Table 1 on p. 2237",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-E2",
-   "study": "sheath2015",
-   "dimension": "E",
-   "summary": "Newly acquired parasites brought the mean back to a level similar to home.",
-   "quote": "the acquired parasites resulted in similar mean parasite numbers per population in England and Wales as the native range of the fishes",
-   "page": 2242,
-   "pdf_page": 8,
-   "locator": "Discussion; Fig. 1b on p. 2240",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-E3",
-   "study": "sheath2015",
-   "dimension": "E",
-   "summary": "No significant difference from native fish in the same waters.",
-   "quote": "also not significantly different to those in the sympatric fishes present in the invaded communities of England and Wales",
-   "page": 2242,
-   "pdf_page": 8,
-   "locator": "Discussion; Fig. 2 on p. 2242",
-   "human_check": "pending"
-  },
-  {
-   "id": "S-E4",
-   "study": "sheath2015",
-   "dimension": "E",
-   "summary": "The authors cautiously suggest that enemy release could partly explain the success of some of these fishes.",
-   "quote": "enemy release could provide some partial explanations for the survival and establishment success of some non-native fishes",
-   "page": 2243,
-   "pdf_page": 9,
-   "locator": "Discussion, summary",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-H1",
-   "study": "taskinen2020",
-   "dimension": "H",
-   "summary": "Invaders face less enemy pressure than native species.",
-   "quote": "invaders benefit from lower pressure of natural enemies when compared to native species",
-   "page": 3168,
-   "pdf_page": 2,
-   "locator": "Introduction",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-H2",
-   "study": "taskinen2020",
-   "dimension": "H",
-   "summary": "Tested prediction: fewer parasite species and lower prevalence than natives.",
-   "quote": "the invasive bivalves would have, on average, fewer parasite species and lower prevalence of infection than the native ones",
-   "page": 3169,
-   "pdf_page": 3,
-   "locator": "Introduction, hypothesis",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-O1",
-   "study": "taskinen2020",
-   "dimension": "O",
-   "summary": "Two measures: parasite taxa richness and the sum of prevalences.",
-   "quote": "We used parasite taxa richness (number of parasite taxa) and sum of prevalences (sum of the prevalence of all parasite taxa for each host species) as the response variables",
-   "page": 3171,
-   "pdf_page": 5,
-   "locator": "Methods, statistical analyses",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-O2",
-   "study": "taskinen2020",
-   "dimension": "O",
-   "summary": "Hosts are compared only where natives and invaders live together.",
-   "quote": "at least one native and one invasive bivalve species are living in sympatry",
-   "page": 3169,
-   "pdf_page": 3,
-   "locator": "Methods, collection",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-C1",
-   "study": "taskinen2020",
-   "dimension": "C",
-   "summary": "Eight waterbodies: one in Estonia, seven in Poland, May–July 2017–2018.",
-   "quote": "Bivalve samples were collected from eight waterbodies, of which one was in Estonia and seven in Poland",
-   "page": 3169,
-   "pdf_page": 3,
-   "locator": "Methods, collection",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-C2",
-   "study": "taskinen2020",
-   "dimension": "C",
-   "summary": "At least two parasites of the zebra mussel came with it to Europe.",
-   "quote": "D. polymorpha was not released from these two enemies during the invasion process",
-   "page": 3174,
-   "pdf_page": 8,
-   "locator": "Discussion",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-E1",
-   "study": "taskinen2020",
-   "dimension": "E",
-   "summary": "Native bivalves carried 2.3 times more parasite taxa.",
-   "quote": "2.3 times higher for the native than for the invasive bivalves (4.8 ± 0.5 vs. 2.1 ± 0.6 taxa",
-   "page": 3172,
-   "pdf_page": 6,
-   "locator": "Results; Fig. 1 on p. 3171",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-E2",
-   "study": "taskinen2020",
-   "dimension": "E",
-   "summary": "Summed prevalence was 2.4 times higher in natives, just under the 0.05 threshold (p = 0.049).",
-   "quote": "2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24 %",
-   "page": 3172,
-   "pdf_page": 6,
-   "locator": "Results; Fig. 2",
-   "human_check": "pending"
-  },
-  {
-   "id": "T-E3",
-   "study": "taskinen2020",
-   "dimension": "E",
-   "summary": "Invaders differ: the Asian clam had no parasites, the Chinese pond mussel had high parasite values at two sites.",
-   "quote": "from not-a-single-parasite in the Asia clam C. fluminea to considerably high values of parasite parameters in the Chinese pond mussel S. woodiana",
-   "page": 3174,
-   "pdf_page": 8,
-   "locator": "Discussion",
-   "human_check": "pending"
+   "checked_by_a_person": false
   }
  ],
  "tests": [
@@ -414,25 +579,27 @@
    "id": "P1",
    "study": "pettersen2016",
    "comparison": "home",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "richness",
-   "result": "4 vs 4 parasite species (native vs introduced), P = 0.865",
+   "result": "Predicted mean number of Gyrodactylus species: 4 in native (95 % CI 3.9-4.1) and 4 in introduced populations (95 % CI 3.8-4.2); χ2 (1 df) = 0.029, P = 0.865.",
+   "note": "",
    "verdict": "contradict",
    "claims": [
-    "P-E1"
+    "pettersen-12"
    ],
-   "caveat": "Based on 10 native and 11 introduced populations; the numbers are totals per group, not species per population."
+   "caveat": "Based on 10 native and 11 introduced populations. The numbers are totals per group, not species per population."
   },
   {
    "id": "P2",
    "study": "pettersen2016",
    "comparison": "home",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "prevalence",
-   "result": "No reported difference, P = 0.119",
+   "result": "No significant difference in the probability of infection with Gyrodactylus spp. between native and introduced minnows: χ2 (1 df) = 4.252, P = 0.119. No group prevalences or confidence intervals are reported. 3 of 14 native and 12 of 29 introduced populations had no infection.",
+   "note": "",
    "verdict": "neutral",
    "claims": [
-    "P-E2"
+    "pettersen-13"
    ],
    "caveat": "The authors count this as non-support. The printed statistics are hard to interpret: χ² = 4.252 gives P = 0.119 only with 2 degrees of freedom, not the 1 printed; with 1 it would be 0.039, a significant difference. Pooled raw counts from Table 1 are 105/407 (26 %) native and 148/871 (17 %) introduced."
   },
@@ -440,76 +607,84 @@
    "id": "P3",
    "study": "pettersen2016",
    "comparison": "home",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "abundance",
-   "result": "0.64 vs 0.35 parasites per fish (native vs introduced), p = 0.003",
+   "result": "Mean number of Gyrodactylus per host in infected populations (29 populations, 880 minnows): native 0.64 ± 1.34 (SD), introduced 0.35 ± 1.58 (SD); group effect P = 0.003 (Table 4); whole model χ2 (28 df) = 553.4, P < 0.0001.",
+   "note": "This differs from the main result: when only infected individuals were used (253 minnows, 21 populations), the mean number of Gyrodactylus did not differ between the two groups. No numbers are given for this.",
    "verdict": "support",
    "claims": [
-    "P-E3"
+    "pettersen-14"
    ],
-   "caveat": "All fish in infected populations. Among infected fish only, the authors report no difference (abstract, p. 1). Table 1 reproduces 0.64 for native fish but gives 0.58, not 0.35, for introduced fish, so the size of the difference is uncertain. The authors do not read this result as support."
+   "caveat": "Table 1 of the paper reproduces 0.64 for native fish but gives 0.58, not 0.35, for introduced fish, so the size of the difference is uncertain. The authors do not read this result as support."
   },
   {
    "id": "S1",
    "study": "sheath2015",
    "comparison": "home",
-   "concept": "original enemies lost",
+   "release": "original enemies lost",
    "measure": "richness",
-   "result": "8.5 % of native-range parasite species still present; slope b = 0.22, 95 % CI −0.24 to 0.67, below 1",
+   "result": "Only 8.5% of the native-range parasite species were recorded in both ranges. Regression of native parasite species per population between ranges: b = 0.22, P = 0.27 against zero; 95% CI -0.24 to 0.67, which excludes 1.0 (equal numbers).",
+   "note": "Repeated with genera, same outcome: b = 0.26, P = 0.36; 95% CI -0.40 to 0.91. By parasite type, specialist species per population differed between ranges (Z = -2.86, P < 0.01), but internal, external and generalist species did not (P > 0.05), which differs from the main result.",
    "verdict": "support",
    "claims": [
-    "S-E1"
-   ]
+    "sheath-12"
+   ],
+   "caveat": ""
   },
   {
    "id": "S2",
    "study": "sheath2015",
    "comparison": "home",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "richness",
-   "result": "Slope b = 0.21, 95 % CI −0.81 to 1.22",
+   "result": "Regression of all parasite species per population between ranges, without the outlier L. delineatus: b = 0.21, P = 0.34 against zero; 95% CI -0.81 to 1.22, which includes both zero and 1.0 (equal numbers).",
+   "note": "Same outcome with genera (b = 0.57, P = 0.19; 95% CI -0.45 to 1.60) and with L. delineatus included (P > 0.05). Internal, external, specialist and generalist parasites also did not differ between ranges (P > 0.05).",
    "verdict": "neutral",
    "claims": [
-    "S-E2"
+    "sheath-13",
+    "sheath-11"
    ],
-   "caveat": "The interval includes both 0 (no relationship) and 1 (equal numbers), so the test cannot tell them apart. One species, L. delineatus, is left out as an outlier; the authors report the same conclusion with it included."
+   "caveat": ""
   },
   {
    "id": "S3",
    "study": "sheath2015",
    "comparison": "neighbours",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "richness",
-   "result": "Slope b = 0.51, 95 % CI −2.56 to 3.58",
+   "result": "Regression of parasite species per population between native and non-native fish in the same waters, five non-native species: b = 0.51, P = 0.51 against zero; 95% CI -2.56 to 3.58, which includes both zero and 1.0 (equal numbers).",
+   "note": "Same outcome for internal, external and generalist parasites separately (P > 0.05 in all cases); there were too few specialist parasites to test.",
    "verdict": "neutral",
    "claims": [
-    "S-E3"
+    "sheath-14"
    ],
-   "caveat": "Five species only; the interval includes both 0 and 1."
+   "caveat": ""
   },
   {
    "id": "T1",
    "study": "taskinen2020",
    "comparison": "neighbours",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "richness",
-   "result": "4.8 vs 2.1 parasite taxa (native vs invasive), p = 0.008",
+   "result": "Mean parasite taxa per site: 4.8 ± 0.5 in native vs. 2.1 ± 0.6 in invasive bivalves (paired t-test, n = 8 sites, t = 3.703, df = 7, p = 0.008).",
+   "note": "Repeated per bivalve species with all sites combined, the result is the same: 8.2 ± 0.9 taxa in native vs. 3.7 ± 1.9 in invasive species (t = 2.553, df = 6, p = 0.043). By invader: S. woodiana 6 taxa, D. polymorpha 5, C. fluminea 0.",
    "verdict": "support",
    "claims": [
-    "T-E1"
+    "taskinen-10"
    ],
-   "caveat": "Per site. Pooled over all sites the result is similar: 8.2 vs 3.7 taxa per species, p = 0.043 (p. 3172), but with only five native and three invasive species."
+   "caveat": "The repeat with all sites combined rests on only five native and three invasive species."
   },
   {
    "id": "T2",
    "study": "taskinen2020",
    "comparison": "neighbours",
-   "concept": "total burden",
+   "release": "total burden",
    "measure": "prevalence",
-   "result": "151 % vs 64 % summed prevalence (native vs invasive), p = 0.049",
+   "result": "Mean summed prevalence per site: 151 ± 27 % in native vs. 64 ± 24 % in invasive bivalves (paired t-test, n = 8 sites, t = 2.378, p = 0.049).",
+   "note": "Comparisons of single parasite taxa within sites frequently also showed higher prevalence in the native species. This differs for D. polymorpha in the Szeszupa River, where P. macrocotyle and the ciliate Conchophthirus were not more prevalent in the natives.",
    "verdict": "support",
    "claims": [
-    "T-E2"
+    "taskinen-11"
    ],
    "caveat": "Only just below 0.05."
   }
@@ -520,9 +695,9 @@
    "title": "Fewer enemies than whom?",
    "text": "Pettersen compares introduced fish with the same species in its native area. Taskinen compares invaders with native competitors in the same water. Sheath does both. Being freed relative to home does not imply an advantage over neighbours.",
    "claims": [
-    "P-O1",
-    "T-O2",
-    "S-O3"
+    "pettersen-4",
+    "taskinen-4",
+    "sheath-5"
    ]
   },
   {
@@ -530,10 +705,11 @@
    "title": "Losing old enemies, or having few enemies?",
    "text": "In Sheath the original parasites are nearly all gone, yet the fish acquired new ones. Both statements are about “release”, and they give different answers.",
    "claims": [
-    "S-O1",
-    "S-O2",
-    "S-E1",
-    "S-E2"
+    "sheath-3",
+    "sheath-4",
+    "sheath-12",
+    "sheath-11",
+    "sheath-13"
    ]
   },
   {
@@ -541,9 +717,9 @@
    "title": "Counting species, infected hosts or parasites",
    "text": "In Pettersen the host species and the comparison stay the same, but the measure and the fish included change. Species number shows no release. Parasites per fish are lower in introduced populations, but not when only infected fish are counted.",
    "claims": [
-    "P-E1",
-    "P-E3",
-    "P-E4"
+    "pettersen-12",
+    "pettersen-14",
+    "pettersen-added-2"
    ]
   },
   {
@@ -551,9 +727,9 @@
    "title": "Which enemies are counted at all",
    "text": "Pettersen counts one genus on the tail fin, Sheath records which parasites are present on the skin and in the internal organs, Taskinen found 15 parasite taxa in dissected mussels and clams (p. 3172).",
    "claims": [
-    "P-O2",
-    "S-O4",
-    "T-O1"
+    "pettersen-7",
+    "sheath-6",
+    "taskinen-4"
    ]
   }
  ]

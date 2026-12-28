@@ -6,11 +6,11 @@ such as "<" or "±" are not checked.
 """
 import sys
 
-from extraction.papers import PAPERS, load_reference, read_pages, squash
+from extraction.papers import PAPERS, load_site_data, read_pages, squash
 
 
 def main():
-    data = load_reference()
+    data = load_site_data()
     pages = {
         study: [squash(page) for page in read_pages(PAPERS / meta["file"])]
         for study, meta in data["studies"].items()

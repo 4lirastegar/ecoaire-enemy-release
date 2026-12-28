@@ -26,6 +26,7 @@ class Test(Strict):
     release: Literal["total burden", "original enemies lost"]
     measure: Literal["richness", "prevalence", "abundance", "other"]
     result: str
+    note: str
     verdict: Literal["support", "contradict", "neutral"]
     quote: str
     pdf_page: int

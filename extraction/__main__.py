@@ -13,7 +13,7 @@ import pathlib
 
 from .grounding import ground
 from .model import DEFAULT_MODEL, build_prompt, extract, prompt_id
-from .papers import EXTRACTED, PAPERS, load_reference, read_pages
+from .papers import EXTRACTED, PAPERS, load_studies, read_pages
 from .schema import Extraction
 
 
@@ -65,8 +65,8 @@ def save(study, accepted, rejected, produced_by, missing_at_first):
 
 
 def main():
-    # Only the file names are used here; the reference claims never reach the model.
-    studies = load_reference()["studies"]
+    # Only the file names are used here; the answer key never reaches the model.
+    studies = load_studies()["studies"]
     args = parse_arguments(studies)
 
     client = None

@@ -1,17 +1,13 @@
 {
  "judged_by": "Claude, by reading both quotes; to be checked by a person",
  "pairs": {
-  "P-E3": [
-   12
-  ],
-  "S-O2": [
-   3
-  ],
-  "S-E1": [
-   10
-  ],
-  "T-H1": [
-   0
-  ]
+  "P-E3": [13],
+  "S-O2": [3],
+  "S-O4": [5],
+  "S-E2": [10, 12],
+  "S-E3": [13],
+  "T-H1": [1],
+  "T-O1": [3],
+  "T-O2": [3]
  }
 }

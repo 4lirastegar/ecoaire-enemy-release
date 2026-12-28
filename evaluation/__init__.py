@@ -1,1 +1,1 @@
-"""Compare the extracted items with the reference in data/data.json."""
+"""Compare the extracted items with the answer key in reference.json."""

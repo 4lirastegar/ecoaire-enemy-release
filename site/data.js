@@ -1,4 +1,4 @@
-// Loads the reference data once. Every section reads it from here.
+// Loads the data once. Every section reads it from here.
 const load = async (path) => (await fetch(path)).json();
 
 export const [data, places] = await Promise.all([load("data/data.json"), load("data/places.json")]);

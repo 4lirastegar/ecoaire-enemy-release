@@ -10,7 +10,7 @@ import subprocess
 import sys
 from html import unescape
 
-from extraction.papers import PAPERS, ROOT, load_reference, squash
+from extraction.papers import PAPERS, ROOT, load_site_data, squash
 
 PICTURES = ROOT / "site" / "pages"
 PLACES = ROOT / "data" / "places.json"
@@ -58,8 +58,10 @@ def save_picture(pdf, page, name):
 
 
 def main():
-    data = load_reference()
+    data = load_site_data()
     PICTURES.mkdir(parents=True, exist_ok=True)
+    for old in PICTURES.glob("*.jpg"):
+        old.unlink()
     places, missing, saved = {}, [], set()
 
     for claim in data["claims"]:

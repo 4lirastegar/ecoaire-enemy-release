@@ -1,0 +1,169 @@
+{
+ "added": [
+  {
+   "id": "pettersen-added-1",
+   "study": "pettersen2016",
+   "dimension": "H",
+   "summary": "That loss should free energy for growth and reproduction.",
+   "quote": "This will provide a fitness advantage as less energy is used to respond to the parasites and more can be allocated to growth and reproduction",
+   "pdf_page": 2
+  },
+  {
+   "id": "pettersen-added-2",
+   "study": "pettersen2016",
+   "dimension": "E",
+   "summary": "The authors say the hypothesis may be imprecise because it usually looks only at presence or absence.",
+   "quote": "may be imprecise as it usually only considers presence or absence of parasite species",
+   "pdf_page": 9
+  }
+ ],
+ "tests": [
+  {
+   "id": "P1",
+   "study": "pettersen2016",
+   "key": [
+    "home",
+    "total burden",
+    "richness"
+   ],
+   "claims": [
+    "pettersen-12"
+   ],
+   "caveat": "Based on 10 native and 11 introduced populations. The numbers are totals per group, not species per population."
+  },
+  {
+   "id": "P2",
+   "study": "pettersen2016",
+   "key": [
+    "home",
+    "total burden",
+    "prevalence"
+   ],
+   "claims": [
+    "pettersen-13"
+   ],
+   "caveat": "The authors count this as non-support. The printed statistics are hard to interpret: χ² = 4.252 gives P = 0.119 only with 2 degrees of freedom, not the 1 printed; with 1 it would be 0.039, a significant difference. Pooled raw counts from Table 1 are 105/407 (26 %) native and 148/871 (17 %) introduced."
+  },
+  {
+   "id": "P3",
+   "study": "pettersen2016",
+   "key": [
+    "home",
+    "total burden",
+    "abundance"
+   ],
+   "claims": [
+    "pettersen-14"
+   ],
+   "caveat": "Table 1 of the paper reproduces 0.64 for native fish but gives 0.58, not 0.35, for introduced fish, so the size of the difference is uncertain. The authors do not read this result as support."
+  },
+  {
+   "id": "S1",
+   "study": "sheath2015",
+   "key": [
+    "home",
+    "original enemies lost",
+    "richness"
+   ],
+   "claims": [
+    "sheath-12"
+   ]
+  },
+  {
+   "id": "S2",
+   "study": "sheath2015",
+   "key": [
+    "home",
+    "total burden",
+    "richness"
+   ],
+   "claims": [
+    "sheath-13",
+    "sheath-11"
+   ]
+  },
+  {
+   "id": "S3",
+   "study": "sheath2015",
+   "key": [
+    "neighbours",
+    "total burden",
+    "richness"
+   ],
+   "claims": [
+    "sheath-14"
+   ]
+  },
+  {
+   "id": "T1",
+   "study": "taskinen2020",
+   "key": [
+    "neighbours",
+    "total burden",
+    "richness"
+   ],
+   "claims": [
+    "taskinen-10"
+   ],
+   "caveat": "The repeat with all sites combined rests on only five native and three invasive species."
+  },
+  {
+   "id": "T2",
+   "study": "taskinen2020",
+   "key": [
+    "neighbours",
+    "total burden",
+    "prevalence"
+   ],
+   "claims": [
+    "taskinen-11"
+   ],
+   "caveat": "Only just below 0.05."
+  }
+ ],
+ "differences": [
+  {
+   "type": "meaning",
+   "title": "Fewer enemies than whom?",
+   "text": "Pettersen compares introduced fish with the same species in its native area. Taskinen compares invaders with native competitors in the same water. Sheath does both. Being freed relative to home does not imply an advantage over neighbours.",
+   "claims": [
+    "pettersen-4",
+    "taskinen-4",
+    "sheath-5"
+   ]
+  },
+  {
+   "type": "meaning",
+   "title": "Losing old enemies, or having few enemies?",
+   "text": "In Sheath the original parasites are nearly all gone, yet the fish acquired new ones. Both statements are about “release”, and they give different answers.",
+   "claims": [
+    "sheath-3",
+    "sheath-4",
+    "sheath-12",
+    "sheath-11",
+    "sheath-13"
+   ]
+  },
+  {
+   "type": "measurement",
+   "title": "Counting species, infected hosts or parasites",
+   "text": "In Pettersen the host species and the comparison stay the same, but the measure and the fish included change. Species number shows no release. Parasites per fish are lower in introduced populations, but not when only infected fish are counted.",
+   "claims": [
+    "pettersen-12",
+    "pettersen-14",
+    "pettersen-added-2"
+   ]
+  },
+  {
+   "type": "measurement",
+   "title": "Which enemies are counted at all",
+   "text": "Pettersen counts one genus on the tail fin, Sheath records which parasites are present on the skin and in the internal organs, Taskinen found 15 parasite taxa in dissected mussels and clams (p. 3172).",
+   "claims": [
+    "pettersen-7",
+    "sheath-6",
+    "taskinen-4"
+   ]
+  }
+ ],
+ "checked_by_a_person": []
+}

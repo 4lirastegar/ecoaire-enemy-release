@@ -9,8 +9,13 @@ PAPERS = ROOT / "papers"
 EXTRACTED = ROOT / "data" / "extracted"
 
 
-def load_reference():
-    """Return the reference data that the website also uses."""
+def load_studies():
+    """Return the hypothesis and the bibliographic data of the papers."""
+    return json.loads((ROOT / "data" / "studies.json").read_text(encoding="utf-8"))
+
+
+def load_site_data():
+    """Return the data that the website shows, built by python3 -m review."""
     return json.loads((ROOT / "data" / "data.json").read_text(encoding="utf-8"))
 
 

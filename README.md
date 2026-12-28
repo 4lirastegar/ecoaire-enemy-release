@@ -45,8 +45,9 @@ Between the studies, the question itself changes. That is a difference in
 | **Evidence** | 4 and 4 parasite species; fewer parasites per fish | 8.5 % of the home parasites still present; no clear difference in total | 2.1 kinds of parasite against 4.8 in natives |
 | **Our verdict: fewer enemies?** | Depends on what is counted | Yes for the old parasites, unclear for all | Yes |
 
-Behind these boxes are 31 passages, each with a quote and a page, and 8 tests built
-on them. All of them are in [`data/data.json`](data/data.json). "Our verdict" is how
+Behind these boxes are 46 passages, each with a quote and a page, and 8 tests built
+on them. A language model extracted 44 of the passages, and a review added the 2 it
+had missed. All of them are in [`data/data.json`](data/data.json). "Our verdict" is how
 this project reads the reported numbers. The authors sometimes conclude otherwise.
 
 ## A tour of the website
@@ -85,29 +86,40 @@ flowchart LR
     A[Paper] --> B[Extract]
     B --> C{Quote in the paper?}
     C -- no, try once more --> B
-    C -- yes --> D[Evaluate]
-    D ~~~ E[ ]
+    C -- yes --> D[Review]
+    D --> F[Website]
+    C -- yes --> G[Compare with the answer key]
+    F ~~~ E[ ]
     style E fill:none,stroke:none
 ```
 
-**Evaluating.** The website does not show this output directly. It shows a second
-set of notes, made in a separate reading of the papers (the "reference" in the
-code). Comparing the two tells how much the extraction finds:
+**Reviewing.** The website shows everything that was extracted. Next to it,
+[`review/review.json`](review/review.json) holds what the extraction does not give:
+two missing passages, remarks on doubtful numbers, and the differences between the
+studies. The short plain texts in the boxes were written separately.
 
-| Compared with the notes on the website | |
-|---|---|
-| Passages found | **28 of 31** |
-| Tests found | **8 of 8** |
-| Same verdict | **7 of 8** |
-| Quotes that are not in the paper | **0** |
+**Evaluating.** To see what the extraction misses, it is compared with an answer key:
+31 passages and 8 tests that Claude noted in a separate reading of the papers.
+
+| Compared with the answer key | First prompt | Improved prompt |
+|---|---|---|
+| Passages found | 28 of 31 | **29 of 31** |
+| Put in the same dimension | 22 of 26 | **29 of 29** |
+| Tests found | 8 of 8 | **8 of 8** |
+| Same verdict | 7 of 8 | **8 of 8** |
+| Quotes that are not in the paper | 0 | **0** |
+
+The first prompt left the choice of passages to the model. The improved one says what
+is needed in each dimension and what to leave out.
 
 **Comparing with experts.** Hi Knowledge gives one label per study. It lists
 Pettersen et al. as undecided and Sheath et al. as supporting. Taskinen et al. is
 not listed, because the last search for studies was in 2016. The labels broadly fit
 what is found here, but one label cannot show that the answer changes inside a study.
 
-**Limits.** A language model also drafted the notes, so the numbers above show
-agreement, not accuracy. Three papers cannot say whether the hypothesis is true,
+**Limits.** A language model also drafted the answer key, so the numbers above show
+agreement, not accuracy. The prompt was improved on these three papers, so a new
+paper may score lower. Three papers cannot say whether the hypothesis is true,
 only why these three disagree. One number is uncertain too: the 0.35 parasites per
 fish printed in Pettersen et al. does not follow from their own Table 1, which
 gives 0.58.
@@ -125,23 +137,25 @@ python3 -m http.server     # then open http://localhost:8000
 
 The rest needs Python 3.10 or later. The commands after `unittest` also need
 Poppler and the three PDFs in `papers/`, under the file names listed in
-`data/data.json`.
+`data/studies.json`.
 
 ```bash
 pip install -r requirements.txt
 python3 -m unittest               # test the code and the website data
 python3 -m checks.verify_quotes   # check the quotes against the PDFs
 python3 -m checks.locate_quotes   # find each quote on its page, for the website
-python3 -m evaluation             # compare extraction and notes
+python3 -m evaluation             # compare the extraction with the answer key
 python3 -m extraction             # extract again, needs Anthropic API credentials
+python3 -m review                 # build the website data from the extraction
 ```
 
 | Folder | Content |
 |---|---|
 | `index.html`, `site/` | the website: one file per section, texts, drawings, page pictures |
-| `data/` | the notes (`data.json`), the place of each quote, the extracted output |
+| `data/` | the extracted output, the website data built from it (`data.json`), the place of each quote |
 | `extraction/` | prompts, output structure, model call, quote check |
-| `evaluation/` | comparison of the two, results |
+| `review/` | what was added to the extraction: missing passages, remarks, differences |
+| `evaluation/` | the answer key, the comparison, results |
 | `checks/`, `tests/` | checks against the papers, tests of the code |
 
 ## Use of AI
@@ -151,12 +165,11 @@ This project was made with Claude (Anthropic), working in Claude Code.
 | | Claude | Me |
 |---|---|---|
 | **Hypothesis and papers** | suggested them | accepted them and collected the PDFs |
-| **Notes and extraction** | drafted the notes, ran the extraction, checked both against the papers | |
+| **Extraction** | wrote the prompts, ran the extraction, reviewed it, drafted the answer key | pointed out that the website did not use the extraction, asked for the change |
 | **Website** | wrote the code and texts, made the drawings | picked the design from several drafts, asked for changes over several rounds |
 | **This README** | wrote it | asked for changes |
 
-The passages have not been checked by a person yet, so `data.json` marks them as
-`pending`. The extraction has not been run through the API yet
+The passages have not been checked by a person yet; `data.json` says so for each one. The extraction has not been run through the API yet
 ([details](extraction/README.md)).
 
 ## Papers

@@ -1,92 +1,104 @@
 {
  "study": "sheath2015",
  "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
- "date": "2026-12-27",
- "prompt_sha256": "b2a6a077e099",
+ "date": "2026-12-28",
+ "prompt_sha256": "8e2b5c70f608",
  "quotes_not_found_first_try": 0,
  "passages": [
   {
    "dimension": "H",
-   "summary": "The hypothesis is taken to predict that losing parasites helps non-native species establish and invade.",
+   "summary": "The authors take enemy release to mean that losing parasites helps non-native species establish and invade.",
    "quote": "The ‘Enemy Release Hypothesis’ predicts that the parasite loss experienced by non-native species will enhance their ability to establish and invade",
    "pdf_page": 2
   },
   {
    "dimension": "H",
-   "summary": "A quantitative expectation is cited: introduced species escape at least 75 % of their native-range parasites and so gain fitness and survival benefits.",
-   "quote": "when a species is introduced, it escapes at least 75 % of their parasites from their native range and thus will gain substantial benefits regarding their fitness and survival in the invasive range",
+   "summary": "Enemy release is examined together with two related ideas: parasite spill-over to native fish and spill-back of native parasites.",
+   "quote": "These outputs were then discussed in relation to enemy release, parasite spillover and parasite spillback processes.",
    "pdf_page": 2
   },
   {
    "dimension": "O",
-   "summary": "Test of original parasites lost: native-range parasite species and genera per population are compared with how many of those same parasites occur in the introduced range.",
-   "quote": "the mean number of parasite species and genera per population for the non-native fishes in their native range versus the number of these parasite species and genera detected in their populations in the introduced range",
+   "summary": "First test: parasite species and genera per population in the native range are compared with how many of those same parasites occur in England and Wales.",
+   "quote": "the first test compared the mean number of parasite species and genera per population for the non-native fishes in their native range versus the number of these parasite species and genera detected in their populations in the introduced range.",
    "pdf_page": 4
   },
   {
    "dimension": "O",
-   "summary": "Test of total burden between ranges: the same regression is repeated with all parasites found in the introduced range, whatever their origin.",
-   "quote": "irrespective of parasite origin, the same test was used, except the data for the introduced range used the mean number of all parasite species and genera recorded per population and fish species",
+   "summary": "Second test: the same comparison between ranges, but counting all parasites in the introduced range, whatever their origin.",
+   "quote": "the same test was used, except the data for the introduced range used the mean number of all parasite species and genera recorded per population and fish species.",
    "pdf_page": 5
   },
   {
    "dimension": "O",
-   "summary": "Test against neighbours: non-native fish are compared with sympatric native fish, with equal parasite numbers per population as the null hypothesis.",
+   "summary": "Third test: non-native fish are compared with native fish living in the same waters, by number of parasite species per population.",
    "quote": "The null hypothesis was the sympatric native and nonnative fish species had equal numbers of parasites per population.",
    "pdf_page": 5
   },
   {
    "dimension": "O",
-   "summary": "Decision rule: equality is rejected only when the regression slope differs significantly from 1.0, judged by its 95 % confidence limits.",
-   "quote": "The null hypothesis was rejected when b was significantly different to 1.0 and vice versa, based on its 95 % confidence limits",
+   "summary": "Only the presence of parasites was recorded, so the share of infected fish and the number of parasites per fish were not tested.",
+   "quote": "no data were tested on parasite prevalence or abundance in subsequent analyses.",
+   "pdf_page": 4
+  },
+  {
+   "dimension": "O",
+   "summary": "Routine microscopy was used, which probably misses pathogens living inside cells, including one known from topmouth gudgeon.",
+   "quote": "these are unlikely to detect intra-cellular pathogens such as Sphaerothecum destruens that is hosted by P. parva",
+   "pdf_page": 9
+  },
+  {
+   "dimension": "C",
+   "summary": "Data for England and Wales come from Environment Agency parasite surveys of wild fish between 2005 and 2013.",
+   "quote": "freshwaters in the introduced range were collated from parasite surveys completed by the Environment Agency between 2005 and 2013",
    "pdf_page": 4
   },
   {
    "dimension": "C",
-   "summary": "Only parasite presence was recorded in the surveys, so prevalence and abundance could not be tested.",
-   "quote": "the data recorded in these surveys was the presence of the parasites, but not their prevalence (proportion of fish per species infected with that parasite) or parasite abundance",
+   "summary": "Apart from one river population of bitterling, all sampled waters were lowland still waters.",
+   "quote": "With the exception of R. amarus from the River Great Ouse in Eastern England, the waters were all lentic sites located in lowland areas below 200 m altitude",
    "pdf_page": 4
   },
   {
    "dimension": "C",
-   "summary": "The species were chosen because parasite data existed for at least one population and they are not used in aquaculture, making earlier anti-parasite treatment unlikely.",
-   "quote": "data on their parasite fauna were available for at least one population and these species are not used in aquaculture in England and Wales",
-   "pdf_page": 2
-  },
-  {
-   "dimension": "C",
-   "summary": "The few populations studied in England and Wales limited statistical power, so the authors advise some caution.",
+   "summary": "The authors warn that few populations could be studied, which limited the power of the tests.",
    "quote": "Some caution in these conclusions is warranted due to the relatively low numbers of populations that could be studied in England and Wales that limited the power of statistical tests.",
    "pdf_page": 8
   },
   {
    "dimension": "C",
-   "summary": "Routine microscopy could miss some introduced pathogens, especially intracellular ones, so parasite loss may be overestimated.",
-   "quote": "Others might have been introduced but were not detected using the methodologies employed.",
-   "pdf_page": 9
-  },
-  {
-   "dimension": "E",
-   "summary": "Only 8.5 % of the original parasite fauna remained, which the authors interpret as aspects of enemy release.",
-   "quote": "they had undergone aspects of enemy release as only 8.5 % of their native parasite fauna remained",
+   "summary": "The seven parasites shared by non-native and native fish were local generalists that the non-native fish had picked up after arrival.",
+   "quote": "these were all generalist parasites native to England and Wales that had been acquired by the non-native fish.",
    "pdf_page": 6
   },
   {
    "dimension": "E",
-   "summary": "Parasites acquired after introduction brought the mean total per population to a level the authors describe as similar to the native range.",
-   "quote": "the acquired parasites resulted in similar mean parasite numbers per population in England and Wales as the native range of the fishes",
-   "pdf_page": 8
+   "summary": "Few original parasites remained: only 8.5% of the native-range parasite species were also found in England and Wales.",
+   "quote": "only 8.5 % of the native parasite species recorded in both ranges",
+   "pdf_page": 5
   },
   {
    "dimension": "E",
-   "summary": "Parasites shared by non-native and native fish were all generalists native to England and Wales that the non-native fish had acquired.",
-   "quote": "these were all generalist parasites native to England and Wales that had been acquired by the non-native fish",
+   "summary": "When all parasites were counted, the numbers in the two ranges could not be shown to differ.",
+   "quote": "with L. delineatus omitted as an outlier the gradients of the regression lines were not significantly different to zero (species: b = 0.21, P = 0.34; genera: (b = 0.57, P = 0.19) or 1.0",
+   "pdf_page": 5
+  },
+  {
+   "dimension": "E",
+   "summary": "Non-native and native fish in the same waters did not differ detectably in parasite species, but the confidence interval is very wide.",
+   "quote": "gradient of the regression line was not significantly different to zero (b = 0.51, P = 0.51) and 1.0 (95 % confidence intervals: -2.56 to 3.58) (Fig. 2), thus the null hypothesis was not rejected.",
    "pdf_page": 6
+  },
+  {
+   "dimension": "E",
+   "summary": "Sunbleak stood out from the other introduced fishes, with six parasite species in its single population in the introduced range.",
+   "quote": "L. delineatus were an extreme outlier due to their high number of parasites per population in the introduced range (6.0; Table 2).",
+   "pdf_page": 5
   },
   {
    "dimension": "E",
    "summary": "The authors conclude cautiously that enemy release may partly explain the success of some of these fishes.",
-   "quote": "enemy release could provide some partial explanations for the survival and establishment success of some non-native fishes in England and Wales",
+   "quote": "enemy release could provide some partial explanations for the survival and establishment success of some non-native fishes in England and Wales.",
    "pdf_page": 9
   }
  ],
@@ -95,27 +107,30 @@
    "comparison": "home",
    "release": "original enemies lost",
    "measure": "richness",
-   "result": "Only 8.5 % of native parasite species were recorded in both ranges. Regression slope of native parasites per population, introduced versus native range: species b = 0.22 (95 % CI -0.24 to 0.67); genera b = 0.26 (95 % CI -0.40 to 0.91). Both slopes are significantly below 1.0, so equality is rejected.",
+   "result": "Only 8.5% of the native-range parasite species were recorded in both ranges. Regression of native parasite species per population between ranges: b = 0.22, P = 0.27 against zero; 95% CI -0.24 to 0.67, which excludes 1.0 (equal numbers).",
+   "note": "Repeated with genera, same outcome: b = 0.26, P = 0.36; 95% CI -0.40 to 0.91. By parasite type, specialist species per population differed between ranges (Z = -2.86, P < 0.01), but internal, external and generalist species did not (P > 0.05), which differs from the main result.",
    "verdict": "support",
-   "quote": "but were significantly different to 1.0 (species: 95 % confidence intervals: -0.24 to 0.67; genera: 95 % confidence intervals -0.40 to 0.91; Fig. 1a), rejecting the null hypothesis",
+   "quote": "only 8.5 % of the native parasite species recorded in both ranges",
    "pdf_page": 5
   },
   {
    "comparison": "home",
    "release": "total burden",
    "measure": "richness",
-   "result": "All parasites per population, introduced versus native range, with L. delineatus omitted as an outlier: species b = 0.21, P = 0.34 (95 % CI -0.81 to 1.22); genera b = 0.57, P = 0.19 (95 % CI -0.45 to 1.60). Slopes differ significantly from neither 0 nor 1.0; the same holds with L. delineatus included.",
+   "result": "Regression of all parasite species per population between ranges, without the outlier L. delineatus: b = 0.21, P = 0.34 against zero; 95% CI -0.81 to 1.22, which includes both zero and 1.0 (equal numbers).",
+   "note": "Same outcome with genera (b = 0.57, P = 0.19; 95% CI -0.45 to 1.60) and with L. delineatus included (P > 0.05). Internal, external, specialist and generalist parasites also did not differ between ranges (P > 0.05).",
    "verdict": "neutral",
-   "quote": "or 1.0 (species: 95 % confidence intervals: -0.81 to 1.22; genera: 95 % confidence intervals -0.45 to 1.60; Fig. 1b)",
+   "quote": "with L. delineatus omitted as an outlier the gradients of the regression lines were not significantly different to zero (species: b = 0.21, P = 0.34; genera: (b = 0.57, P = 0.19) or 1.0",
    "pdf_page": 5
   },
   {
    "comparison": "neighbours",
    "release": "total burden",
    "measure": "richness",
-   "result": "Parasite species per population, non-native versus sympatric native fish (five non-native species): b = 0.51, P = 0.51 (95 % CI -2.56 to 3.58). The slope differs significantly from neither 0 nor 1.0, and the interval is very wide.",
+   "result": "Regression of parasite species per population between native and non-native fish in the same waters, five non-native species: b = 0.51, P = 0.51 against zero; 95% CI -2.56 to 3.58, which includes both zero and 1.0 (equal numbers).",
+   "note": "Same outcome for internal, external and generalist parasites separately (P > 0.05 in all cases); there were too few specialist parasites to test.",
    "verdict": "neutral",
-   "quote": "different to zero (b = 0.51, P = 0.51) and 1.0 (95 % confidence intervals: -2.56 to 3.58) (Fig. 2), thus the null hypothesis was not rejected",
+   "quote": "gradient of the regression line was not significantly different to zero (b = 0.51, P = 0.51) and 1.0 (95 % confidence intervals: -2.56 to 3.58) (Fig. 2), thus the null hypothesis was not rejected.",
    "pdf_page": 6
   }
  ],

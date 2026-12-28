@@ -1,24 +1,24 @@
 {
  "total": {
   "reference_passages": 31,
-  "found": 28,
-  "found_same_text": 22,
-  "found_in_tests": 2,
-  "found_same_point": 4,
-  "paired_with_a_passage": 26,
-  "same_dimension": 22,
-  "extracted_passages": 41,
+  "found": 29,
+  "found_same_text": 21,
+  "found_in_tests": 0,
+  "found_same_point": 8,
+  "paired_with_a_passage": 29,
+  "same_dimension": 29,
+  "extracted_passages": 44,
   "extra_passages": 15,
   "reference_tests": 8,
   "tests_found": 8,
-  "same_verdict": 7,
-  "extra_tests": 1,
+  "same_verdict": 8,
+  "extra_tests": 0,
   "quotes_not_found_first_try": 0
  },
  "studies": {
   "pettersen2016": {
    "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
-   "extracted_passages": 14,
+   "extracted_passages": 15,
    "quotes_not_found_first_try": 0,
    "passages": [
     {
@@ -31,11 +31,9 @@
     },
     {
      "id": "P-H2",
-     "match": "same text",
-     "extracted": [
-      1
-     ],
-     "same_dimension": true
+     "match": "missing",
+     "extracted": [],
+     "same_dimension": false
     },
     {
      "id": "P-O1",
@@ -49,7 +47,7 @@
      "id": "P-O2",
      "match": "same text",
      "extracted": [
-      5
+      6
      ],
      "same_dimension": true
     },
@@ -57,54 +55,57 @@
      "id": "P-C1",
      "match": "same text",
      "extracted": [
-      3
-     ],
-     "same_dimension": false
-    },
-    {
-     "id": "P-C2",
-     "match": "same text",
-     "extracted": [
       7
      ],
      "same_dimension": true
     },
     {
+     "id": "P-C2",
+     "match": "same text",
+     "extracted": [
+      9
+     ],
+     "same_dimension": true
+    },
+    {
      "id": "P-E1",
-     "match": "in tests",
-     "extracted": [],
-     "same_dimension": false
+     "match": "same text",
+     "extracted": [
+      11
+     ],
+     "same_dimension": true
     },
     {
      "id": "P-E2",
-     "match": "in tests",
-     "extracted": [],
-     "same_dimension": false
-    },
-    {
-     "id": "P-E3",
-     "match": "same point",
+     "match": "same text",
      "extracted": [
       12
      ],
      "same_dimension": true
     },
     {
-     "id": "P-E4",
-     "match": "same text",
+     "id": "P-E3",
+     "match": "same point",
      "extracted": [
-      2
+      13
      ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-E4",
+     "match": "missing",
+     "extracted": [],
      "same_dimension": false
     }
    ],
    "extra_passages": [
-    6,
+    1,
+    2,
+    3,
+    5,
     8,
-    9,
     10,
-    11,
-    13
+    14
    ],
    "tests": [
     {
@@ -130,17 +131,16 @@
      "test": "home / total burden / abundance",
      "reference": "support",
      "extracted": [
-      "support",
-      "neutral"
+      "support"
      ],
-     "agree": false
+     "agree": true
     }
    ],
    "extra_tests": []
   },
   "sheath2015": {
    "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
-   "extracted_passages": 14,
+   "extracted_passages": 16,
    "quotes_not_found_first_try": 0,
    "passages": [
     {
@@ -153,9 +153,11 @@
     },
     {
      "id": "S-H2",
-     "match": "missing",
-     "extracted": [],
-     "same_dimension": false
+     "match": "same text",
+     "extracted": [
+      1
+     ],
+     "same_dimension": true
     },
     {
      "id": "S-O1",
@@ -183,20 +185,14 @@
     },
     {
      "id": "S-O4",
-     "match": "same text",
+     "match": "same point",
      "extracted": [
-      6
+      5
      ],
-     "same_dimension": false
+     "same_dimension": true
     },
     {
      "id": "S-C1",
-     "match": "missing",
-     "extracted": [],
-     "same_dimension": false
-    },
-    {
-     "id": "S-C2",
      "match": "same text",
      "extracted": [
       8
@@ -204,15 +200,15 @@
      "same_dimension": true
     },
     {
-     "id": "S-E1",
-     "match": "same point",
+     "id": "S-C2",
+     "match": "same text",
      "extracted": [
-      10
+      9
      ],
      "same_dimension": true
     },
     {
-     "id": "S-E2",
+     "id": "S-E1",
      "match": "same text",
      "extracted": [
       11
@@ -220,26 +216,35 @@
      "same_dimension": true
     },
     {
+     "id": "S-E2",
+     "match": "same point",
+     "extracted": [
+      10,
+      12
+     ],
+     "same_dimension": true
+    },
+    {
      "id": "S-E3",
-     "match": "missing",
-     "extracted": [],
-     "same_dimension": false
+     "match": "same point",
+     "extracted": [
+      13
+     ],
+     "same_dimension": true
     },
     {
      "id": "S-E4",
      "match": "same text",
      "extracted": [
-      13
+      15
      ],
      "same_dimension": true
     }
    ],
    "extra_passages": [
-    1,
-    5,
+    6,
     7,
-    9,
-    12
+    14
    ],
    "tests": [
     {
@@ -281,7 +286,7 @@
      "id": "T-H1",
      "match": "same point",
      "extracted": [
-      0
+      1
      ],
      "same_dimension": true
     },
@@ -289,21 +294,21 @@
      "id": "T-H2",
      "match": "same text",
      "extracted": [
-      1
+      2
      ],
      "same_dimension": true
     },
     {
      "id": "T-O1",
-     "match": "same text",
+     "match": "same point",
      "extracted": [
-      4
+      3
      ],
      "same_dimension": true
     },
     {
      "id": "T-O2",
-     "match": "same text",
+     "match": "same point",
      "extracted": [
       3
      ],
@@ -321,7 +326,7 @@
      "id": "T-C2",
      "match": "same text",
      "extracted": [
-      7
+      8
      ],
      "same_dimension": true
     },
@@ -345,15 +350,16 @@
      "id": "T-E3",
      "match": "same text",
      "extracted": [
-      8
+      11
      ],
-     "same_dimension": false
+     "same_dimension": true
     }
    ],
    "extra_passages": [
-    2,
+    0,
+    4,
     5,
-    11,
+    7,
     12
    ],
    "tests": [
@@ -362,7 +368,6 @@
      "test": "neighbours / total burden / richness",
      "reference": "support",
      "extracted": [
-      "support",
       "support"
      ],
      "agree": true
@@ -377,15 +382,7 @@
      "agree": true
     }
    ],
-   "extra_tests": [
-    {
-     "test": "home / original enemies lost / richness",
-     "extracted": [
-      "support",
-      "neutral"
-     ]
-    }
-   ]
+   "extra_tests": []
   }
  }
 }

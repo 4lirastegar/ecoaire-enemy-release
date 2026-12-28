@@ -1,12 +1,12 @@
 """Command line: python3 -m evaluation
 
-Compares data/extracted/ with data/data.json, prints a summary and writes the
+Compares data/extracted/ with evaluation/reference.json, prints a summary and writes the
 details to evaluation/results.json. Needs no API credentials.
 """
 import json
 import pathlib
 
-from extraction.papers import EXTRACTED, PAPERS, load_reference, read_pages, squash
+from extraction.papers import EXTRACTED, PAPERS, load_studies, read_pages, squash
 
 from .matching import match_passages, match_tests
 
@@ -78,7 +78,8 @@ def print_report(studies, total):
 
 
 def main():
-    reference = load_reference()
+    answer_key = json.loads((HERE / "reference.json").read_text(encoding="utf-8"))
+    reference = {**load_studies(), **answer_key}
     same_point = json.loads((HERE / "same_point.json").read_text(encoding="utf-8"))["pairs"]
     studies = {s: evaluate_study(s, reference, same_point) for s in reference["studies"]}
     total = summarise(studies)
