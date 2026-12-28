@@ -10,30 +10,32 @@ This project asks why. The short answer: they did not ask the same question.
 
 ![Start of the website: a fish jumps into a new lake and its parasites fall behind](screenshots/start.jpg)
 
-## What the comparison shows
+## One group of fish, three answers
 
-**Fewer parasites than whom?** Pettersen et al. compare introduced minnows in
-Norway with minnows in their native waters. Taskinen et al. compare invasive
-mussels and clams with the native ones living beside them. The first asks whether
-the newcomers left something behind. The second asks whether they are better off
-than their neighbours. A newcomer can do one without the other.
+Start with the minnows of Pettersen et al., who studied native and introduced
+populations in Norway. Do the newcomers have fewer parasites?
 
-**Which parasites?** Sheath et al. make both comparisons, for seven fishes in
-England and Wales. Only 8.5 % of the parasite species known from home were still
-there, which looks like a clear release. But the fish had picked up new parasites.
-Counting old and new together, the data are too few to say whether they had fewer
-than at home, or fewer than the local fish.
+- Count the parasite **species**: no. Both groups carry an estimated four.
+- Count the parasites on **each fish**: yes, 0.35 against 0.64.
+- Look at **infected fish only**: no difference again.
 
-**Counted how?** Even one study can give several answers. In Pettersen et al. both
-groups of minnows carry an estimated four parasite species, so there is no release. Count the
-parasites on each fish, and the newcomers have fewer: 0.35 against 0.64. Look only
-at infected fish, and that difference is gone.
+The question never changed, only the way of counting. This is a difference in
+**measurement**.
 
-The first two are differences in **meaning**: the question itself changes. The
-third is a difference in **measurement**: the question stays, and only the way of
-checking it changes.
+Between the studies, the question itself changes. That is a difference in
+**meaning**, and it happens in two ways:
 
-## The three studies
+- **Which parasites count?** Sheath et al. looked at seven fishes brought to England
+  and Wales. Only 8.5 % of the parasite species known from home were still there,
+  which looks like a clear release. But the fish had also picked up new parasites.
+  With old and new together, the data are too few to say whether they carry fewer
+  than at home, or fewer than the local fish.
+- **Fewer than whom?** Pettersen et al. compare newcomers with their own species in
+  native waters. Taskinen et al. compare invasive mussels and clams with the native
+  ones living beside them, and find 2.1 kinds of parasite against 4.8. Leaving
+  something behind and being better off than the neighbours are not the same thing.
+
+## All three in one table
 
 | | Pettersen et al. 2016 | Sheath et al. 2015 | Taskinen et al. 2020 |
 |---|---|---|---|
@@ -41,16 +43,16 @@ checking it changes.
 | **Operationalisation** | Minnows in new and in native waters: parasite species, infected fish, parasites per fish | Seven fishes against their own species at home and against local fish: parasite species | Invasive against native mussels and clams in the same water: kinds of parasite, and how common each is |
 | **Context** | Norway, 43 populations, 1278 fish | England and Wales, mostly still lowland waters, few populations | Eight waters, one in Estonia and seven in Poland |
 | **Evidence** | 4 and 4 parasite species; fewer parasites per fish | 8.5 % of the home parasites still present; no clear difference in total | 2.1 kinds of parasite against 4.8 in natives |
-| **Release?** | Depends on what is counted | Yes for the old parasites, unclear for all | Yes |
+| **Our verdict: fewer enemies?** | Depends on what is counted | Yes for the old parasites, unclear for all | Yes |
 
-This is a summary. [`data/data.json`](data/data.json) has the full set: 31 passages,
-each with a quote and a page, and the 8 tests built on them. The verdicts are this project's reading
-of the reported numbers, not always the authors' own conclusion.
+Behind these boxes are 31 passages, each with a quote and a page, and 8 tests built
+on them. All of them are in [`data/data.json`](data/data.json). "Our verdict" is how
+this project reads the reported numbers. The authors sometimes conclude otherwise.
 
-## Using the website
+## A tour of the website
 
-**Compare** puts the three studies in one table. Choose any box to see where it
-comes from: the passage is marked on the page of the paper.
+**Compare** is the table above, but every box opens its source: the passage, marked
+on the page of the paper.
 
 | | |
 |---|---|
@@ -90,8 +92,7 @@ flowchart LR
 
 **Evaluating.** The website does not show this output directly. It shows a second
 set of notes, made in a separate reading of the papers (the "reference" in the
-code). Comparing the two tells how
-much the extraction finds:
+code). Comparing the two tells how much the extraction finds:
 
 | Compared with the notes on the website | |
 |---|---|
@@ -114,7 +115,7 @@ gives 0.58.
 More: [how the extraction works](extraction/README.md) ·
 [evaluation in detail](evaluation/README.md)
 
-## Running it
+## Run it yourself
 
 The website is plain HTML, CSS and JavaScript, without a build step:
 
@@ -145,14 +146,18 @@ python3 -m extraction             # extract again, needs Anthropic API credentia
 
 ## Use of AI
 
-I made this with Claude (Anthropic). Claude suggested the hypothesis and the papers,
-drafted the notes, ran the extraction,
-checked both against the papers, and wrote the code, the texts, including this
-README, and the drawings. The extraction was run inside Claude Code, not yet
-through the API ([details](extraction/README.md)).
+This project was made with Claude (Anthropic), working in Claude Code.
 
-I collected the papers, set the direction of the website, reviewed it in several
-rounds and asked for changes, including a new design.
+| | Claude | Me |
+|---|---|---|
+| **Hypothesis and papers** | suggested them | accepted them and collected the PDFs |
+| **Notes and extraction** | drafted the notes, ran the extraction, checked both against the papers | |
+| **Website** | wrote the code and texts, made the drawings | picked the design from several drafts, asked for changes over several rounds |
+| **This README** | wrote it | asked for changes |
+
+The passages have not been checked by a person yet, so `data.json` marks them as
+`pending`. The extraction has not been run through the API yet
+([details](extraction/README.md)).
 
 ## Papers
 
