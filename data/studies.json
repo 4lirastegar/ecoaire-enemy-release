@@ -14,7 +14,7 @@
    "doi": "10.1186/s13071-016-1306-y",
    "mirror": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730603/",
    "licence": "CC BY 4.0",
-   "file": "13071_2016_Article_1306.pdf",
+   "file": "pettersen2016.pdf",
    "page_offset": 0,
    "organism": "Eurasian minnow",
    "hik": {
@@ -35,7 +35,7 @@
    "doi": "10.1007/s10530-015-0857-8",
    "mirror": "https://eprints.bournemouth.ac.uk/22885/",
    "licence": "CC BY 4.0",
-   "file": "BIOL INV.10.1007_s10530-015-0857-8.pdf",
+   "file": "sheath2015.pdf",
    "page_offset": 2234,
    "organism": "Seven non-native fishes",
    "hik": {
@@ -56,7 +56,7 @@
    "doi": "10.1007/s10750-020-04284-0",
    "mirror": "https://dspace.emu.ee/items/766470c3-755f-4c98-ab39-8c7b76f5aa6e",
    "licence": "CC BY 4.0",
-   "file": "Parasites in sympatric populations.pdf",
+   "file": "taskinen2020.pdf",
    "page_offset": 3166,
    "organism": "Freshwater mussels and clams",
    "hik": {

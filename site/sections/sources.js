@@ -21,7 +21,8 @@ function passage(id) {
     ${page(id, `${study.short}, page ${claim.page}, with the quote marked`)}
     <p>${esc(study.short)}, page ${claim.page}${inFile}.
       ${claim.source === "extraction" ? "" : "The extraction missed this passage; it was added in the review."}
-      <a href="${esc(study.mirror)}" target="_blank" rel="noopener">Open the paper</a></p>
+      <a href="papers/${study.file}#page=${claim.pdf_page}" target="_blank" rel="noopener">Open the paper at this page</a> ·
+      <a href="#${id}">Link to this passage</a></p>
   </article>`;
 }
 
@@ -48,6 +49,14 @@ function open({ claims: ids, title, test }) {
   showMarks();
 }
 
+/** A link such as #pettersen-12 opens that passage. */
+function openFromAddress() {
+  const id = location.hash.slice(1);
+  if (!claims[id]) return;
+  $("source").close();
+  open({ claims: id, title: data.studies[claims[id].study].short });
+}
+
 export function listenForSources() {
   document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-claims]");
@@ -55,4 +64,9 @@ export function listenForSources() {
     else if (event.target === $("source")) $("source").close();
   });
   $("close").addEventListener("click", () => $("source").close());
+  $("source").addEventListener("close", () => {
+    if (claims[location.hash.slice(1)]) history.replaceState(null, "", location.pathname + location.search);
+  });
+  window.addEventListener("hashchange", openFromAddress);
+  openFromAddress();
 }

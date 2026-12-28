@@ -1,5 +1,3 @@
-# The papers are linked in the README, not redistributed here
-papers/*.pdf
 .env
 __pycache__/
 .venv/

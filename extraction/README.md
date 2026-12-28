@@ -36,7 +36,7 @@ no tools. That makes a run easy to follow and to repeat.
 ## Run
 
 Needs Python 3.10 or later, `pdftotext` (poppler) and the three PDFs in
-`papers/`, under the file names listed in `data/studies.json`.
+`papers/`.
 
 ```bash
 pip install -r requirements.txt

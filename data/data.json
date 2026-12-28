@@ -14,7 +14,7 @@
    "doi": "10.1186/s13071-016-1306-y",
    "mirror": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730603/",
    "licence": "CC BY 4.0",
-   "file": "13071_2016_Article_1306.pdf",
+   "file": "pettersen2016.pdf",
    "page_offset": 0,
    "organism": "Eurasian minnow",
    "hik": {
@@ -35,7 +35,7 @@
    "doi": "10.1007/s10530-015-0857-8",
    "mirror": "https://eprints.bournemouth.ac.uk/22885/",
    "licence": "CC BY 4.0",
-   "file": "BIOL INV.10.1007_s10530-015-0857-8.pdf",
+   "file": "sheath2015.pdf",
    "page_offset": 2234,
    "organism": "Seven non-native fishes",
    "hik": {
@@ -56,7 +56,7 @@
    "doi": "10.1007/s10750-020-04284-0",
    "mirror": "https://dspace.emu.ee/items/766470c3-755f-4c98-ab39-8c7b76f5aa6e",
    "licence": "CC BY 4.0",
-   "file": "Parasites in sympatric populations.pdf",
+   "file": "taskinen2020.pdf",
    "page_offset": 3166,
    "organism": "Freshwater mussels and clams",
    "hik": {
@@ -64,6 +64,26 @@
    },
    "overall": "support",
    "overall_note": "Invaders carried fewer parasite taxa and a lower summed prevalence than native neighbours."
+  }
+ },
+ "summaries": {
+  "pettersen2016": {
+   "H": "Newcomers lose some of their enemies. That leaves more energy for growing and breeding.",
+   "O": "Newcomers against the same fish in its native waters. Counted: kinds of parasite, infected fish and parasites per fish.",
+   "C": "Norway, 1997–2003. 1278 fish from 43 populations: 14 native and 29 introduced. The newcomers live mainly in the mountains, and nobody knows which waters they came from.",
+   "E": "The same number of kinds, but fewer parasites per fish."
+  },
+  "sheath2015": {
+   "H": "Losing parasites helps a newcomer to settle and spread.",
+   "O": "Newcomers against their own kind back home, and against local fish. Counted: kinds of parasite.",
+   "C": "England and Wales, 2005–2013. Seven kinds of fish, nearly all from still, lowland waters. Few populations could be studied, so a real difference can be missed.",
+   "E": "Most old parasites were gone, but new ones had arrived."
+  },
+  "taskinen2020": {
+   "H": "Newcomers suffer less from parasites than the locals they compete with.",
+   "O": "Newcomers against locals in the same water. Counted: kinds of parasite, and how common each one is.",
+   "C": "One water in Estonia and seven in Poland, 2017–2018. The aim was 30 animals of each species per water, but that was not always possible.",
+   "E": "Newcomers had fewer than half as many kinds of parasite."
   }
  },
  "claims": [
@@ -197,7 +217,7 @@
    "quote": "the predicted mean number of Gyrodactylus species was 4 species both in the native (95 % confidence interval: 3.9-4.1) and the introduced populations (3.8-4.2).",
    "pdf_page": 7,
    "page": 7,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "pettersen-13",
@@ -208,7 +228,7 @@
    "quote": "The prevalence did not differ between native and introduced minnows (χ21 = 4.252, P = 0.119)",
    "pdf_page": 7,
    "page": 7,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "pettersen-14",
@@ -219,7 +239,7 @@
    "quote": "the mean number of Gyrodactylus individuals (all species) per host differed significantly between the native (0.64 ± 1.34, mean ± SD) and introduced (0.35 ± 1.58) minnow groups",
    "pdf_page": 7,
    "page": 7,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "pettersen-15",
@@ -362,7 +382,7 @@
    "quote": "only 8.5 % of the native parasite species recorded in both ranges",
    "pdf_page": 5,
    "page": 2239,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "sheath-13",
@@ -373,7 +393,7 @@
    "quote": "with L. delineatus omitted as an outlier the gradients of the regression lines were not significantly different to zero (species: b = 0.21, P = 0.34; genera: (b = 0.57, P = 0.19) or 1.0",
    "pdf_page": 5,
    "page": 2239,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "sheath-14",
@@ -384,7 +404,7 @@
    "quote": "gradient of the regression line was not significantly different to zero (b = 0.51, P = 0.51) and 1.0 (95 % confidence intervals: -2.56 to 3.58) (Fig. 2), thus the null hypothesis was not rejected.",
    "pdf_page": 6,
    "page": 2240,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "sheath-15",
@@ -516,7 +536,7 @@
    "quote": "Mean (± s.e.) average parasite taxa richness over the eight study sites was 2.3 times higher for the native than for the invasive bivalves (4.8 ± 0.5 vs. 2.1 ± 0.6 taxa",
    "pdf_page": 6,
    "page": 3172,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "taskinen-11",
@@ -527,7 +547,7 @@
    "quote": "the mean (± s.e.) average summed prevalence of infections of different parasites over the eight study sites was 2.4 times higher for the native than for the invasive bivalves (151 ± 27 vs. 64 ± 24",
    "pdf_page": 6,
    "page": 3172,
-   "checked_by_a_person": false
+   "checked_by_a_person": true
   },
   {
    "id": "taskinen-12",
@@ -587,7 +607,22 @@
    "claims": [
     "pettersen-12"
    ],
-   "caveat": "Based on 10 native and 11 introduced populations. The numbers are totals per group, not species per population."
+   "caveat": "Based on 10 native and 11 introduced populations. The numbers are totals per group, not species per population.",
+   "plain": {
+    "text": "Both groups of minnows carried the same number of parasite species: four.",
+    "rows": [
+     [
+      "In native waters",
+      4
+     ],
+     [
+      "Newcomers",
+      4
+     ]
+    ],
+    "unit": "",
+    "note": "Predicted number of parasite species"
+   }
   },
   {
    "id": "P2",
@@ -601,7 +636,22 @@
    "claims": [
     "pettersen-13"
    ],
-   "caveat": "The authors count this as non-support. The printed statistics are hard to interpret: χ² = 4.252 gives P = 0.119 only with 2 degrees of freedom, not the 1 printed; with 1 it would be 0.039, a significant difference. Pooled raw counts from Table 1 are 105/407 (26 %) native and 148/871 (17 %) introduced."
+   "caveat": "The authors count this as non-support. The printed statistics are hard to interpret: χ² = 4.252 gives P = 0.119 only with 2 degrees of freedom, not the 1 printed; with 1 it would be 0.039, a significant difference. Pooled raw counts from Table 1 are 105/407 (26 %) native and 148/871 (17 %) introduced.",
+   "plain": {
+    "text": "17 % is lower than 26 %, but the paper says the two groups did not differ. Its printed statistics do not fit together, so we cannot tell if the gap is real.",
+    "rows": [
+     [
+      "In native waters",
+      26
+     ],
+     [
+      "Newcomers",
+      17
+     ]
+    ],
+    "unit": " %",
+    "note": "Infected fish, counted from Table 1 of the paper"
+   }
   },
   {
    "id": "P3",
@@ -615,7 +665,22 @@
    "claims": [
     "pettersen-14"
    ],
-   "caveat": "Table 1 of the paper reproduces 0.64 for native fish but gives 0.58, not 0.35, for introduced fish, so the size of the difference is uncertain. The authors do not read this result as support."
+   "caveat": "Table 1 of the paper reproduces 0.64 for native fish but gives 0.58, not 0.35, for introduced fish, so the size of the difference is uncertain. The authors do not read this result as support.",
+   "plain": {
+    "text": "The average newcomer carried fewer parasites. But among infected fish only, the difference was gone.",
+    "rows": [
+     [
+      "In native waters",
+      0.64
+     ],
+     [
+      "Newcomers",
+      0.35
+     ]
+    ],
+    "unit": "",
+    "note": "Parasites per fish, in populations with infected fish"
+   }
   },
   {
    "id": "S1",
@@ -629,7 +694,22 @@
    "claims": [
     "sheath-12"
    ],
-   "caveat": ""
+   "caveat": "",
+   "plain": {
+    "text": "Nearly all the parasites known from home were missing. Only 8.5 % of the species were found in both places.",
+    "rows": [
+     [
+      "Known from home",
+      100
+     ],
+     [
+      "Still there",
+      8.5
+     ]
+    ],
+    "unit": " %",
+    "note": "Parasite species of the home range"
+   }
   },
   {
    "id": "S2",
@@ -644,7 +724,10 @@
     "sheath-13",
     "sheath-11"
    ],
-   "caveat": ""
+   "caveat": "",
+   "plain": {
+    "text": "The fish lost old parasites but picked up new ones. Counting both, there are too few data to say if they had fewer than at home."
+   }
   },
   {
    "id": "S3",
@@ -658,7 +741,10 @@
    "claims": [
     "sheath-14"
    ],
-   "caveat": ""
+   "caveat": "",
+   "plain": {
+    "text": "Only five species could be compared with local fish. That is too few to tell."
+   }
   },
   {
    "id": "T1",
@@ -672,7 +758,22 @@
    "claims": [
     "taskinen-10"
    ],
-   "caveat": "The repeat with all sites combined rests on only five native and three invasive species."
+   "caveat": "The repeat with all sites combined rests on only five native and three invasive species.",
+   "plain": {
+    "text": "At the average site, local mussels carried about five kinds of parasite. The newcomers carried about two.",
+    "rows": [
+     [
+      "Locals",
+      4.8
+     ],
+     [
+      "Newcomers",
+      2.1
+     ]
+    ],
+    "unit": "",
+    "note": "Kinds of parasite per site"
+   }
   },
   {
    "id": "T2",
@@ -686,7 +787,22 @@
    "claims": [
     "taskinen-11"
    ],
-   "caveat": "Only just below 0.05."
+   "caveat": "Only just below 0.05.",
+   "plain": {
+    "text": "Infection was more common in local mussels. The result is only just statistically significant.",
+    "rows": [
+     [
+      "Locals",
+      151
+     ],
+     [
+      "Newcomers",
+      64
+     ]
+    ],
+    "unit": " %",
+    "note": "Shares infected with each parasite, added up, so the sum can pass 100 %"
+   }
   }
  ],
  "differences": [
@@ -730,6 +846,26 @@
     "pettersen-7",
     "sheath-6",
     "taskinen-4"
+   ]
+  },
+  {
+   "type": "context",
+   "title": "Other animals, other waters",
+   "text": "Pettersen follows one small fish in Norway, Sheath seven fishes in mostly still waters in England and Wales, Taskinen mussels and clams in Estonia and Poland. With three studies we cannot tell how much of the disagreement comes from this.",
+   "claims": [
+    "pettersen-8",
+    "sheath-9",
+    "taskinen-7"
+   ]
+  },
+  {
+   "type": "context",
+   "title": "How much data there was",
+   "text": "Pettersen sampled 43 populations. Sheath had only a few and warns that this weakens the tests. So “unclear” in Sheath may only mean too little data. It does not mean that there is no difference.",
+   "claims": [
+    "pettersen-8",
+    "sheath-10",
+    "sheath-14"
    ]
   }
  ]

@@ -1,10 +1,15 @@
-"""Tests that the website data is complete: python3 -m unittest"""
+"""Tests that the website data is complete and fits the papers: python3 -m unittest"""
+import csv
 import json
 import re
 import unittest
 
 from extraction.papers import ROOT, load_site_data
 from review.__main__ import build
+
+
+def numbers(text):
+    return set(re.findall(r"\d+(?:\.\d+)?", text))
 
 
 class SiteData(unittest.TestCase):
@@ -32,10 +37,36 @@ class SiteData(unittest.TestCase):
         for claim in self.data["claims"]:
             self.assertIn(f"{claim['study']}-{claim['page']}.jpg", self.places[claim["id"]]["picture"])
 
-    def test_every_test_has_a_plain_text(self):
-        content = (ROOT / "site" / "content.js").read_text(encoding="utf-8")
-        texts = re.search(r"export const TESTS = \{(.*?)\n\};", content, re.S)[1]
-        self.assertEqual(set(re.findall(r"^  (\w+): \{", texts, re.M)), {test["id"] for test in self.data["tests"]})
+    def test_shown_numbers_are_in_the_source(self):
+        """Every compared number is in the quote, the result or the remark of its test."""
+        quotes = {claim["id"]: claim["quote"] for claim in self.data["claims"]}
+        for test in self.data["tests"]:
+            source = numbers(" ".join([quotes[test["claims"][0]], test["result"], test["caveat"]]))
+            for name, value in test["plain"].get("rows", []):
+                if name != "Known from home":  # the 100 % that the share is taken of
+                    self.assertIn(str(value), source, test["id"])
+
+    def test_summaries_use_numbers_from_their_passages(self):
+        for study, summary in self.data["summaries"].items():
+            for dimension, text in summary.items():
+                source = " ".join(
+                    f"{claim['quote']} {claim['summary']}" for claim in self.data["claims"]
+                    if claim["study"] == study and claim["dimension"] == dimension)
+                self.assertLessEqual(numbers(text), numbers(source), f"{study} {dimension}")
+
+    def test_infected_minnows_follow_from_table_1(self):
+        with open(ROOT / "data" / "pettersen_table1.csv", encoding="utf-8") as file:
+            table = list(csv.DictReader(file))
+        shares = []
+        for group in ("native", "introduced"):
+            rows = [row for row in table if row["group"] == group]
+            shares.append(round(100 * sum(int(row["n_infected"]) for row in rows) / sum(int(row["n_fish"]) for row in rows)))
+        shown = next(test["plain"]["rows"] for test in self.data["tests"] if test["id"] == "P2")
+        self.assertEqual(shares, [value for _, value in shown])
+
+    def test_papers_are_there_to_open(self):
+        for study in self.data["studies"].values():
+            self.assertTrue((ROOT / "papers" / study["file"]).is_file())
 
 
 if __name__ == "__main__":

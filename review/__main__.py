@@ -2,7 +2,8 @@
 
 Builds data/data.json, which the website reads, from data/extracted/. Every
 extracted passage is kept as it is. review.json adds what the extraction does not
-give: missing passages, remarks on the tests and the differences between studies.
+give: plain-language summaries, missing passages, remarks on the tests and the
+differences between studies.
 """
 import json
 import pathlib
@@ -31,7 +32,7 @@ def build_claims(extracted, review, studies):
 
 
 def build_tests(extracted, review):
-    """The extracted tests, with an id, their passages and a remark."""
+    """The extracted tests, with an id, their passages, a remark and a plain text."""
     tests = []
     for entry in review["tests"]:
         matches = [
@@ -42,7 +43,8 @@ def build_tests(extracted, review):
             raise SystemExit(f"{entry['id']}: {len(matches)} extracted tests fit, expected 1")
         test = {name: value for name, value in matches[0].items() if name not in ("quote", "pdf_page")}
         tests.append({"id": entry["id"], "study": entry["study"], **test,
-                      "claims": entry["claims"], "caveat": entry.get("caveat", "")})
+                      "claims": entry["claims"], "caveat": entry.get("caveat", ""),
+                      "plain": entry["plain"]})
     return tests
 
 
@@ -55,6 +57,7 @@ def build():
     }
     return {
         **meta,
+        "summaries": review["summaries"],
         "claims": build_claims(extracted, review, meta["studies"]),
         "tests": build_tests(extracted, review),
         "differences": review["differences"],

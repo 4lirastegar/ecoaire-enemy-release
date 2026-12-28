@@ -1,4 +1,5 @@
-// Plain-language texts. Facts, quotes and page numbers come from data/data.json.
+// Labels and explanations. Everything taken from the papers comes from data/data.json:
+// quotes, pages, results, numbers and the plain summaries.
 
 export const VERDICT = { support: "Yes", contradict: "No", neutral: "Unclear" };
 
@@ -19,80 +20,10 @@ export const NOT_TESTED = {
   "load neighbours": { title: "Not tested", text: "None of the three studies counted parasites per animal in newcomers and locals." },
 };
 
-// rows: the two numbers that are compared. Tests with too few data have none.
-export const TESTS = {
-  P1: {
-    text: "Both groups of minnows carried the same number of parasite species: four.",
-    unit: "",
-    rows: [["In native waters", 4], ["Newcomers", 4]],
-    note: "Predicted number of parasite species",
-  },
-  P2: {
-    text: "The paper reports no difference in how many fish were infected. But its printed statistics do not fit together, so this stays open.",
-    unit: " %",
-    rows: [["In native waters", 26], ["Newcomers", 17]],
-    note: "Infected fish, counted from Table 1 of the paper",
-  },
-  P3: {
-    text: "The average newcomer carried fewer parasites. But among infected fish only, the difference was gone.",
-    unit: "",
-    rows: [["In native waters", 0.64], ["Newcomers", 0.35]],
-    note: "Parasites per fish, in populations with infected fish",
-  },
-  S1: {
-    text: "Nearly all the parasites known from home were missing. Only 8.5 % of the species were found in both places.",
-    unit: " %",
-    rows: [["Known from home", 100], ["Still there", 8.5]],
-    note: "Parasite species of the home range",
-  },
-  S2: {
-    text: "The fish lost old parasites but picked up new ones. Counting both, there are too few data to say if they had fewer than at home.",
-  },
-  S3: {
-    text: "Only five species could be compared with local fish. That is too few to tell.",
-  },
-  T1: {
-    text: "At the average site, local mussels carried about five kinds of parasite. The newcomers carried about two.",
-    unit: "",
-    rows: [["Locals", 4.8], ["Newcomers", 2.1]],
-    note: "Kinds of parasite per site",
-  },
-  T2: {
-    text: "Infection was more common in local mussels. The result is only just statistically significant.",
-    unit: " %",
-    rows: [["Locals", 151], ["Newcomers", 64]],
-    note: "Shares infected with each parasite, added up, so the sum can pass 100 %",
-  },
-};
-
 export const STUDIES = {
-  pettersen2016: {
-    look: "minnow",
-    name: "The minnow",
-    caption: "Eurasian minnow",
-    H: "Newcomers lose some of their enemies. That leaves more energy for growing and breeding.",
-    O: "Newcomers against the same fish in its native waters. Counted: kinds of parasite, infected fish and parasites per fish.",
-    C: "Norway. 43 populations, 1278 fish.",
-    E: "The same number of kinds, but fewer parasites per fish.",
-  },
-  sheath2015: {
-    look: "catfish",
-    name: "The catfish and six others",
-    caption: "Wels catfish, one of seven fishes studied",
-    H: "Losing parasites helps a newcomer to settle and spread.",
-    O: "Newcomers against their own kind back home, and against local fish. Counted: kinds of parasite.",
-    C: "England and Wales. Mostly still, lowland waters. Few populations, so a real difference can be missed.",
-    E: "Most old parasites were gone, but new ones had arrived.",
-  },
-  taskinen2020: {
-    look: "mussel",
-    name: "The mussels",
-    caption: "Freshwater mussel, one of eight mussels and clams studied",
-    H: "Newcomers suffer less from parasites than the locals they compete with.",
-    O: "Newcomers against locals in the same water. Counted: kinds of parasite, and how common each one is.",
-    C: "One water in Estonia, seven in Poland.",
-    E: "Newcomers had fewer than half as many kinds of parasite.",
-  },
+  pettersen2016: { look: "minnow", name: "The minnow", caption: "Eurasian minnow" },
+  sheath2015: { look: "catfish", name: "The catfish and six others", caption: "Wels catfish, one of seven fishes studied" },
+  taskinen2020: { look: "mussel", name: "The mussels", caption: "Freshwater mussel, one of eight mussels and clams studied" },
 };
 
 export const DIMENSIONS = {
@@ -105,6 +36,7 @@ export const DIMENSIONS = {
 export const DIFFERENCES = {
   meaning: { title: "They meant different things", text: "The question itself changes. Two studies can both be right and still give different answers." },
   measurement: { title: "They counted different things", text: "The question stays the same, but the way of checking it changes." },
+  context: { title: "They looked in different places", text: "The question and the counting can be the same, and the answer can still depend on the animal, the water and the amount of data." },
 };
 
 // Who each study compares the newcomers with, and what that can tell us
@@ -124,11 +56,11 @@ export const WHOM = {
   },
 };
 
-// The same minnows, counted in three ways. Numbers come from the rows in TESTS.
+// The same minnows, counted in three ways. The numbers come from data.json.
 export const COUNTS = {
-  P1: { label: "Kinds of parasite", unit: "Kinds of parasite, predicted from the samples. The colours only tell kinds apart. Drawn far larger than life.", caption: "The parasites on the tail fin belong to about four kinds in each group." },
-  P2: { label: "Infected fish", unit: "Infected fish out of every 100.", caption: "The statistics printed in the paper do not fit together, so this stays open." },
-  P3: { label: "Parasites per fish", unit: "Parasites on every 100 fish, in populations with infected fish.", caption: "Among infected fish only, the difference was gone." },
+  P1: { label: "Kinds of parasite", unit: "Kinds of parasite, predicted from the samples. The colours only tell kinds apart. Drawn far larger than life." },
+  P2: { label: "Infected fish", unit: "Infected fish out of every 100." },
+  P3: { label: "Parasites per fish", unit: "Parasites on every 100 fish, in populations with infected fish." },
 };
 
 export const HIK = {

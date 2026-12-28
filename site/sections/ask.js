@@ -1,5 +1,5 @@
 // The question with two choices, its answers, and the overview of all questions.
-import { COMPARISONS, MEASURES, NOT_TESTED, STUDIES, TESTS, VERDICT } from "../content.js";
+import { COMPARISONS, MEASURES, NOT_TESTED, STUDIES, VERDICT } from "../content.js";
 import { data, tests } from "../data.js";
 import { animal } from "../drawings.js";
 import { $, esc, sourceButton, verdict } from "../parts.js";
@@ -18,7 +18,7 @@ function bars({ rows, unit, note }) {
 
 function answerCard(test) {
   const { look, name } = STUDIES[test.study];
-  const { text, rows, unit, note } = TESTS[test.id];
+  const { text, rows, unit, note } = test.plain;
   return `<article class="answer ${test.verdict}">
     ${animal(look)}
     <h3>${VERDICT[test.verdict]}</h3>

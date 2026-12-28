@@ -1,5 +1,5 @@
-// Differences in meaning (compared with whom?) and in measurement (what is counted?).
-import { COUNTS, DIFFERENCES, STUDIES, TESTS, WHOM } from "../content.js";
+// Differences in meaning (compared with whom?), in measurement (what is counted?) and in context.
+import { COUNTS, DIFFERENCES, STUDIES, WHOM } from "../content.js";
 import { data, tests } from "../data.js";
 import { ANIMALS } from "../drawings.js";
 import { $, choices, esc, onChoice, sourceButton, verdict } from "../parts.js";
@@ -50,9 +50,9 @@ function group(id, name, value) {
 }
 
 function showCount(id) {
-  $("count").innerHTML = `<p class="unit">${COUNTS[id].unit}</p><div class="groups">${TESTS[id].rows.map(([name, value]) => group(id, name, value)).join("")}</div>
+  $("count").innerHTML = `<p class="unit">${COUNTS[id].unit}</p><div class="groups">${tests[id].plain.rows.map(([name, value]) => group(id, name, value)).join("")}</div>
     <p class="result">Did the newcomers have fewer? ${verdict(tests[id].verdict)}</p>
-    <p>${COUNTS[id].caption} ${sourceButton(tests[id].claims, `The minnow: ${COUNTS[id].label.toLowerCase()}`)}</p>`;
+    <p>${esc(tests[id].plain.text)} ${sourceButton(tests[id].claims, `The minnow: ${COUNTS[id].label.toLowerCase()}`)}</p>`;
 }
 
 /** The written differences of one type, from data.json. */
@@ -61,22 +61,24 @@ function articles(type) {
     `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p>${sourceButton(item.claims, item.title)}</article>`).join("");
 }
 
-function part(type, question, tool) {
+function part(type, tool = "") {
   const { title, text } = DIFFERENCES[type];
   $(type).innerHTML = `<header><h3>${title}</h3><p>${text}</p></header>
-    <div class="tool"><p class="ask-tool">${question}</p>${tool}</div>
+    ${tool && `<div class="tool">${tool}</div>`}
     <div class="articles">${articles(type)}</div>`;
 }
 
 export function drawWhy() {
   const studies = Object.entries(STUDIES).map(([key, study]) => [key, study.name]);
-  part("meaning", "Fewer parasites than whom? Choose a study.",
-    `${choices("Study", studies, "pettersen2016")}<div id="whom" aria-live="polite"></div>`);
+  part("meaning", `<p class="ask-tool">Fewer parasites than whom? Choose a study.</p>
+    ${choices("Study", studies, "pettersen2016")}<div id="whom" aria-live="polite"></div>`);
   showWhom("pettersen2016");
   onChoice($("meaning"), showWhom);
 
-  part("measurement", "One study of minnows, three ways to count. Choose one.",
-    `${choices("Way to count", Object.entries(COUNTS).map(([id, count]) => [id, count.label]), "P1")}<div id="count" aria-live="polite"></div>`);
+  part("measurement", `<p class="ask-tool">One study of minnows, three ways to count. Choose one.</p>
+    ${choices("Way to count", Object.entries(COUNTS).map(([id, count]) => [id, count.label]), "P1")}<div id="count" aria-live="polite"></div>`);
   showCount("P1");
   onChoice($("measurement"), showCount);
+
+  part("context");
 }

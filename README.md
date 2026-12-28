@@ -53,14 +53,16 @@ this project reads the reported numbers. The authors sometimes conclude otherwis
 ## A tour of the website
 
 **Compare** is the table above, but every box opens its source: the passage, marked
-on the page of the paper.
+on the page of the paper. Each passage has its own link and opens the paper at that
+page.
 
 | | |
 |---|---|
 | ![The three studies in one table](screenshots/compare.jpg) | ![A passage marked on the page of the paper](screenshots/source.jpg) |
 
 **Why they differ** lets you switch between studies and between ways of counting,
-and see the answer change.
+and see the answer change. It also shows what differs in context: the animals, the
+waters and the amount of data.
 
 ![The same study, counted in another way, gives another answer](screenshots/why.jpg)
 
@@ -93,39 +95,29 @@ flowchart LR
     style E fill:none,stroke:none
 ```
 
-**Reviewing.** The website shows everything that was extracted. Next to it,
-[`review/review.json`](review/review.json) holds what the extraction does not give:
-two missing passages, remarks on doubtful numbers, and the differences between the
-studies. The short plain texts in the boxes were written separately.
+**Reviewing.** The website shows everything that was extracted.
+[`review/review.json`](review/review.json) adds what the extraction does not give:
+two missing passages, remarks on doubtful numbers, the differences between the
+studies, and the short plain texts. Tests check that the numbers in those texts
+come from the passages behind them.
 
-**Evaluating.** To see what the extraction misses, it is compared with an answer key:
-31 passages and 8 tests that Claude noted in a separate reading of the papers.
-
-| Compared with the answer key | First prompt | Improved prompt |
-|---|---|---|
-| Passages found | 28 of 31 | **29 of 31** |
-| Put in the same dimension | 22 of 26 | **29 of 29** |
-| Tests found | 8 of 8 | **8 of 8** |
-| Same verdict | 7 of 8 | **8 of 8** |
-| Quotes that are not in the paper | 0 | **0** |
-
-The first prompt left the choice of passages to the model. The improved one says what
-is needed in each dimension and what to leave out.
+**Evaluating.** To see what the extraction misses, it is compared with an answer key
+from a separate reading of the papers. It found 29 of 31 passages and all 8 tests,
+with the same verdicts and no invented quote ([details](evaluation/README.md)).
 
 **Comparing with experts.** Hi Knowledge gives one label per study. It lists
 Pettersen et al. as undecided and Sheath et al. as supporting. Taskinen et al. is
 not listed, because the last search for studies was in 2016. The labels broadly fit
 what is found here, but one label cannot show that the answer changes inside a study.
 
-**Limits.** A language model also drafted the answer key, so the numbers above show
+**Limits.** A language model also drafted the answer key, so these scores show
 agreement, not accuracy. The prompt was improved on these three papers, so a new
 paper may score lower. Three papers cannot say whether the hypothesis is true,
 only why these three disagree. One number is uncertain too: the 0.35 parasites per
 fish printed in Pettersen et al. does not follow from their own Table 1, which
 gives 0.58.
 
-More: [how the extraction works](extraction/README.md) ·
-[evaluation in detail](evaluation/README.md)
+More: [how the extraction works](extraction/README.md)
 
 ## Run it yourself
 
@@ -135,9 +127,8 @@ The website is plain HTML, CSS and JavaScript, without a build step:
 python3 -m http.server     # then open http://localhost:8000
 ```
 
-The rest needs Python 3.10 or later. The commands after `unittest` also need
-Poppler and the three PDFs in `papers/`, under the file names listed in
-`data/studies.json`.
+The rest needs Python 3.10 or later. The checks, the evaluation and the extraction
+also need Poppler, to read the PDFs in `papers/`.
 
 ```bash
 pip install -r requirements.txt
@@ -152,9 +143,10 @@ python3 -m review                 # build the website data from the extraction
 | Folder | Content |
 |---|---|
 | `index.html`, `site/` | the website: one file per section, texts, drawings, page pictures |
+| `papers/` | the three papers, unchanged |
 | `data/` | the extracted output, the website data built from it (`data.json`), the place of each quote |
 | `extraction/` | prompts, output structure, model call, quote check |
-| `review/` | what was added to the extraction: missing passages, remarks, differences |
+| `review/` | what was added to the extraction: plain texts, missing passages, remarks, differences |
 | `evaluation/` | the answer key, the comparison, results |
 | `checks/`, `tests/` | checks against the papers, tests of the code |
 
@@ -165,16 +157,19 @@ This project was made with Claude (Anthropic), working in Claude Code.
 | | Claude | Me |
 |---|---|---|
 | **Hypothesis and papers** | suggested them | accepted them and collected the PDFs |
-| **Extraction** | wrote the prompts, ran the extraction, reviewed it, drafted the answer key | pointed out that the website did not use the extraction, asked for the change |
+| **Extraction** | wrote the prompts, ran the extraction, reviewed it, drafted the answer key | checked the eight main results against the papers, had the website built from the extraction |
 | **Website** | wrote the code and texts, made the drawings | picked the design from several drafts, asked for changes over several rounds |
 | **This README** | wrote it | asked for changes |
 
-The passages have not been checked by a person yet; `data.json` says so for each one. The extraction has not been run through the API yet
+I checked the main passage behind each of the eight tests against the papers myself.
+The other 38 passages were checked by code and by Claude only; `data.json` marks
+which is which. The extraction has not been run through the API yet
 ([details](extraction/README.md)).
 
 ## Papers
 
-All three are open access under CC BY 4.0. The website shows the pages that are
+All three are open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+so copies are kept in [`papers/`](papers). The website shows the pages that are
 quoted; the yellow marks were added. The publisher's site was not available when
 the papers were collected, so the PDFs come from the open copies linked here.
 
@@ -190,3 +185,12 @@ the papers were collected, so the PDFs come from the open copies linked here.
   Riccardi N (2020) Parasites in sympatric populations of native and invasive
   freshwater bivalves. Hydrobiologia 848:3167–3178.
   [Open copy](https://dspace.emu.ee/items/766470c3-755f-4c98-ab39-8c7b76f5aa6e) · [doi:10.1007/s10750-020-04284-0](https://doi.org/10.1007/s10750-020-04284-0)
+
+## Licence
+
+The code, texts and drawings are under the [MIT licence](LICENSE). Three things keep
+their own licence:
+
+- the papers in `papers/`, their pages in `site/pages/` and the quotes: CC BY 4.0, by
+  the authors listed above
+- the fonts Figtree and Young Serif: SIL Open Font License, in `site/fonts/`

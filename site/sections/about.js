@@ -10,5 +10,6 @@ export function drawAbout() {
   $("words").innerHTML = pairs(WORDS);
   $("papers").innerHTML = Object.values(data.studies).map((study) =>
     `<li>${esc(study.authors)} (${study.year}) ${esc(study.title)}. ${esc(study.journal)}.
-      <a href="${esc(study.mirror)}" target="_blank" rel="noopener">Open copy</a>. DOI ${esc(study.doi)}, ${esc(study.licence)}</li>`).join("");
+      <a href="papers/${study.file}" target="_blank" rel="noopener">Read the paper</a>.
+      <a href="${esc(study.mirror)}" target="_blank" rel="noopener">Source of the copy</a>. DOI ${esc(study.doi)}, ${esc(study.licence)}</li>`).join("");
 }

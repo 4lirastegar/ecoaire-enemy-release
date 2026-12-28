@@ -20,8 +20,8 @@ function cell(key, dimension) {
   const study = STUDIES[key];
   const list = data.claims.filter((claim) => claim.study === key && claim.dimension === dimension);
   return `<td><button type="button" data-claims="${list.map((claim) => claim.id).join(" ")}" data-title="${study.name}: ${DIMENSIONS[dimension].label.toLowerCase()}">
-    <b class="name">${study.name}</b>
-    <span>${study[dimension]}</span>
+    <b class="name">${study.name} <small>${esc(data.studies[key].short)}</small></b>
+    <span>${esc(data.summaries[key][dimension])}</span>
     ${dimension === "E" ? results(key) : ""}
     <small class="pages">${pages(list)}</small></button></td>`;
 }
