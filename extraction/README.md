@@ -22,6 +22,17 @@ PDF -> text per page -> model (prompt + schema) -> quote check -> data/extracted
 It is not an agent: the order of the steps is always the same and the model has
 no tools. That makes a run easy to follow and to repeat.
 
+## One extracted passage
+
+```json
+{
+  "dimension": "O",
+  "summary": "Parasites are counted only on the caudal fin, which is assumed to represent the whole Gyrodactylus community of the fish.",
+  "quote": "Thus we here assume that parasite counts on the caudal fin are representative for the total Gyrodactylus spp. community.",
+  "pdf_page": 3
+}
+```
+
 ## Run
 
 Needs Python 3.10 or later, `pdftotext` (poppler) and the three PDFs in

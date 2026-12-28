@@ -1,156 +1,162 @@
-# One hypothesis, three answers
+# Do invaders leave their enemies behind?
 
-Introduced species are said to succeed because they leave their natural enemies
-behind. This is the **enemy release hypothesis**. Three freshwater studies tested
-it and did not agree. This project shows why: they did not ask the same question.
+**Website: https://4lirastegar.github.io/ecoaire-enemy-release/**
 
-| Study | Compared with | What was counted | Result |
+When people move a fish or a mussel to a new lake, many of its parasites may stay
+behind. The **enemy release hypothesis** says this is one reason why newcomers do
+so well. Three freshwater studies tested it, and they did not agree.
+
+This project asks why. The short answer: they did not ask the same question.
+
+![Start of the website: a fish jumps into a new lake and its parasites fall behind](screenshots/start.jpg)
+
+## What the comparison shows
+
+**Fewer parasites than whom?** Pettersen et al. compare introduced minnows in
+Norway with minnows in their native waters. Taskinen et al. compare invasive
+mussels and clams with the native ones living beside them. The first asks whether
+the newcomers left something behind. The second asks whether they are better off
+than their neighbours. A newcomer can do one without the other.
+
+**Which parasites?** Sheath et al. make both comparisons, for seven fishes in
+England and Wales. Only 8.5 % of the parasite species known from home were still
+there, which looks like a clear release. But the fish had picked up new parasites.
+Counting old and new together, the data are too few to say whether they had fewer
+than at home, or fewer than the local fish.
+
+**Counted how?** Even one study can give several answers. In Pettersen et al. both
+groups of minnows carry an estimated four parasite species, so there is no release. Count the
+parasites on each fish, and the newcomers have fewer: 0.35 against 0.64. Look only
+at infected fish, and that difference is gone.
+
+The first two are differences in **meaning**: the question itself changes. The
+third is a difference in **measurement**: the question stays, and only the way of
+checking it changes.
+
+## The three studies
+
+| | Pettersen et al. 2016 | Sheath et al. 2015 | Taskinen et al. 2020 |
 |---|---|---|---|
-| [Pettersen et al. 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4730603/), minnows | the same species at home | parasite species | no release |
-| | | share of infected fish | unclear |
-| | | parasites per fish | release, but not among infected fish only |
-| [Sheath et al. 2015](https://eprints.bournemouth.ac.uk/22885/), seven fishes | the same species at home | original parasite species still present | release |
-| | the same species at home | all parasite species | unclear |
-| | native neighbours | all parasite species | unclear |
-| [Taskinen et al. 2020](https://dspace.emu.ee/items/766470c3-755f-4c98-ab39-8c7b76f5aa6e), mussels and clams | native neighbours | parasite species and groups | release |
-| | | summed share of infected hosts | release, just significant |
+| **Hypothesis** | Newcomers lose enemies and have more energy to grow and breed | Losing parasites helps newcomers settle and spread | Newcomers suffer less from parasites than natives |
+| **Operationalisation** | Minnows in new and in native waters: parasite species, infected fish, parasites per fish | Seven fishes against their own species at home and against local fish: parasite species | Invasive against native mussels and clams in the same water: kinds of parasite, and how common each is |
+| **Context** | Norway, 43 populations, 1278 fish | England and Wales, mostly still lowland waters, few populations | Eight waters, one in Estonia and seven in Poland |
+| **Evidence** | 4 and 4 parasite species; fewer parasites per fish | 8.5 % of the home parasites still present; no clear difference in total | 2.1 kinds of parasite against 4.8 in natives |
+| **Release?** | Depends on what is counted | Yes for the old parasites, unclear for all | Yes |
 
-The results are this project's reading of the reported numbers, not always the
-authors' own conclusion.
+This is a summary. [`data/data.json`](data/data.json) has the full set: 31 passages,
+each with a quote and a page, and the 8 tests built on them. The verdicts are this project's reading
+of the reported numbers, not always the authors' own conclusion.
 
-## The website
+## Using the website
+
+**Compare** puts the three studies in one table. Choose any box to see where it
+comes from: the passage is marked on the page of the paper.
 
 | | |
 |---|---|
-| ![Start of the page: a fish jumps into a new lake and its parasites fall behind](screenshots/start.jpg) | ![The three studies in one table](screenshots/compare.jpg) |
-| ![The same study counted in another way gives another answer](screenshots/why.jpg) | ![A passage marked on the page of the paper](screenshots/source.jpg) |
+| ![The three studies in one table](screenshots/compare.jpg) | ![A passage marked on the page of the paper](screenshots/source.jpg) |
 
-1. **Compare:** what each study expected, compared, sampled and found. Choose any
-   box to see the passage, marked on the page of the paper.
-2. **Why they differ:** differences in meaning (fewer parasites than whom?), apart
-   from differences in measurement (what was counted?). Switch between studies and
-   ways of counting to see the answer change.
-3. **Ask:** build a question and see which study answers yes, no or unclear.
+**Why they differ** lets you switch between studies and between ways of counting,
+and see the answer change.
 
-It is plain HTML, CSS and JavaScript, without a build step. To open it locally, run
-`python3 -m http.server` here and go to `http://localhost:8000`.
+![The same study, counted in another way, gives another answer](screenshots/why.jpg)
+
+**Ask** lets you build your own question, and each study answers yes, no or unclear.
 
 ## Methodology
 
+**Choosing the papers.** The hypothesis comes from the
+[Hi Knowledge](https://v2020.hi-knowledge.org/invasion-biology/) network. The three
+papers are open access, so every passage can be shown and checked. They were chosen
+because they test the same idea in different ways: against home, against the
+neighbours, and both.
+
+**Extracting.** A language model reads each paper and must answer in a fixed
+structure: hypothesis, operationalisation, context, evidence, and every test with
+its result. Each answer needs an exact quote. Ordinary code then looks for that
+quote in the paper. If it is not there, the model gets one more try, and after that
+the answer is rejected.
+
 ```mermaid
 flowchart LR
-    A[Paper] --> B[1. Extract]
-    B --> C{2. Quote in the paper?}
+    A[Paper] --> B[Extract]
+    B --> C{Quote in the paper?}
     C -- no, try once more --> B
-    C -- yes --> D[3. Fixed output]
-    D --> E[4. Evaluate]
+    C -- yes --> D[Evaluate]
+    D ~~~ E[ ]
+    style E fill:none,stroke:none
 ```
 
-### 1. Extract
+**Evaluating.** The website does not show this output directly. It shows a second
+set of notes, made in a separate reading of the papers (the "reference" in the
+code). Comparing the two tells how
+much the extraction finds:
 
-The PDF is turned into text, page by page. A language model reads it with
-[one prompt](extraction/prompts/extract.md) and looks for four things:
-
-| | | Question |
-|---|---|---|
-| **H** | Hypothesis | What do the authors think the hypothesis claims? |
-| **O** | Operationalisation | What do they compare and measure? |
-| **C** | Context | Which conditions matter? |
-| **E** | Evidence | What did they find? |
-
-It also lists every test of the hypothesis, with a verdict: support, contradict
-or neutral.
-
-### 2. Repeat
-
-Ordinary code searches for every quote in the paper. If a quote is not there, it
-goes back to the model once with [a second prompt](extraction/prompts/repair.md).
-If it is still wrong, it is rejected. Wrong page numbers are corrected.
-
-### 3. Fixed output
-
-The model has to answer in [a fixed structure](extraction/schema.py):
-
-```json
-{
-  "dimension": "O",
-  "summary": "Parasites are counted only on the caudal fin, which is assumed to represent the whole Gyrodactylus community of the fish.",
-  "quote": "Thus we here assume that parasite counts on the caudal fin are representative for the total Gyrodactylus spp. community.",
-  "pdf_page": 3
-}
-```
-
-### 4. Evaluate
-
-The website shows the reference, not the raw output. The two are compared: the
-reference has 31 passages and 8 tests.
-
-| | |
+| Compared with the notes on the website | |
 |---|---|
-| Reference passages found | **28 of 31** |
-| Reference tests found | **8 of 8** |
+| Passages found | **28 of 31** |
+| Tests found | **8 of 8** |
 | Same verdict | **7 of 8** |
 | Quotes that are not in the paper | **0** |
 
-This is agreement, not accuracy: the reference was also drafted with a language
-model. [Method, differences and limits](evaluation/README.md)
+**Comparing with experts.** Hi Knowledge gives one label per study. It lists
+Pettersen et al. as undecided and Sheath et al. as supporting. Taskinen et al. is
+not listed, because the last search for studies was in 2016. The labels broadly fit
+what is found here, but one label cannot show that the answer changes inside a study.
 
-## Comparison with Hi Knowledge
+**Limits.** A language model also drafted the notes, so the numbers above show
+agreement, not accuracy. Three papers cannot say whether the hypothesis is true,
+only why these three disagree. One number is uncertain too: the 0.35 parasites per
+fish printed in Pettersen et al. does not follow from their own Table 1, which
+gives 0.58.
 
-[Hi Knowledge](https://v2020.hi-knowledge.org/invasion-biology/) also separates
-the two comparisons: aliens at home and abroad (HAI), and aliens and natives
-(ANI). Its [list of studies](https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Enemy_release.xlsx)
-gives one label per study and sub-hypothesis.
+More: [how the extraction works](extraction/README.md) ·
+[evaluation in detail](evaluation/README.md)
 
-| Study | Hi Knowledge | This project |
-|---|---|---|
-| Pettersen et al. 2016 | HAI, undecided | the answer changes with the measure |
-| Sheath et al. 2015 | HAI, supported | supported for original parasites, unclear for all parasites |
-| Taskinen et al. 2020 | not listed; its last search was in 2016 | supported, compared with neighbours |
+## Running it
 
-## Run it
+The website is plain HTML, CSS and JavaScript, without a build step:
 
-Needs Python 3.10 or later, `pdftotext` and `pdftoppm` (Poppler), and the
-three PDFs in `papers/` ([where to get them](#papers)), under the file names
-listed in `data/data.json`.
+```bash
+python3 -m http.server     # then open http://localhost:8000
+```
+
+The rest needs Python 3.10 or later. All but the first test also need Poppler and
+the three PDFs in `papers/`, under the file names listed in `data/data.json`.
 
 ```bash
 pip install -r requirements.txt
-python3 -m unittest               # test the code
-python3 -m checks.verify_quotes   # check the reference quotes against the PDFs
+python3 -m unittest               # test the code and the website data
+python3 -m checks.verify_quotes   # check the quotes against the PDFs
 python3 -m checks.locate_quotes   # find each quote on its page, for the website
-python3 -m evaluation             # compare output and reference
+python3 -m evaluation             # compare extraction and notes
 python3 -m extraction             # extract again, needs Anthropic API credentials
 ```
 
-## Folders
-
 | Folder | Content |
 |---|---|
-| `index.html`, `site/` | the website: one file per section in `sections/`, texts in `content.js`, drawings in `drawings.js`, page pictures in `pages/` |
+| `index.html`, `site/` | the website: one file per section, texts, drawings, page pictures |
+| `data/` | the notes (`data.json`), the place of each quote, the extracted output |
 | `extraction/` | prompts, output structure, model call, quote check |
-| `evaluation/` | comparison with the reference, results |
-| `data/` | reference (`data.json`), position of each quote (`places.json`), extracted output (`extracted/`) |
-| `checks/` | checks of the reference against the papers, search for the quotes on the pages |
-| `tests/` | tests of the code and of the website data, also run on GitHub |
+| `evaluation/` | comparison of the two, results |
+| `checks/`, `tests/` | checks against the papers, tests of the code |
 
 ## Use of AI
 
-Claude (Anthropic) drafted the reference, ran the extraction, reviewed both
-against the papers, and wrote the code, the website texts and the drawings. The
-extraction was run by separate agents in Claude Code with the prompt above, not
-yet through the API
-([details](extraction/README.md)).
+I made this with Claude (Anthropic). Claude suggested the hypothesis and the papers,
+drafted the notes, ran the extraction,
+checked both against the papers, and wrote the code, the texts, including this
+README, and the drawings. The extraction was run inside Claude Code, not yet
+through the API ([details](extraction/README.md)).
+
+I collected the papers, set the direction of the website, reviewed it in several
+rounds and asked for changes, including a new design.
 
 ## Papers
 
 All three are open access under CC BY 4.0. The website shows the pages that are
-quoted; the yellow marks were added.
-
-The publisher's site returned an error (503) when the papers were collected in
-December 2026. The PDFs were therefore downloaded from the open copies linked
-here: PubMed Central, Bournemouth University and the Estonian University of Life
-Sciences. The DOIs identify the published versions.
+quoted; the yellow marks were added. The publisher's site was not available when
+the papers were collected, so the PDFs come from the open copies linked here.
 
 - Pettersen RA, Østbye K, Holmen J, Vøllestad LA, Mo TA (2016) *Gyrodactylus* spp.
   diversity in native and introduced minnow (*Phoxinus phoxinus*) populations: no
