@@ -61,7 +61,8 @@ and see the answer change.
 
 ![The same study, counted in another way, gives another answer](screenshots/why.jpg)
 
-**Ask** lets you build your own question, and each study answers yes, no or unclear.
+**Ask** lets you build your own question. The studies that tested it answer yes, no or
+unclear.
 
 ## Methodology
 
@@ -121,8 +122,9 @@ The website is plain HTML, CSS and JavaScript, without a build step:
 python3 -m http.server     # then open http://localhost:8000
 ```
 
-The rest needs Python 3.10 or later. All but the first test also need Poppler and
-the three PDFs in `papers/`, under the file names listed in `data/data.json`.
+The rest needs Python 3.10 or later. The commands after `unittest` also need
+Poppler and the three PDFs in `papers/`, under the file names listed in
+`data/data.json`.
 
 ```bash
 pip install -r requirements.txt
