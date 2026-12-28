@@ -1,0 +1,44 @@
+population,location,river,group,n_fish,n_infected,n_gyrodactylus
+1,Sørkedalselva,Lysaker,native,55,17,41
+2,Fallselva,Drammen,native,41,9,14
+3,Hunnselva,Glomma,native,45,11,19
+4,Elverum,Glomma,native,18,13,27
+5,Julussa,Glomma,native,10,10,28
+6,Søre Osa,Glomma,native,20,10,12
+7,Femunden,Trysil,native,22,8,11
+8,Sørli,Sørli,native,19,10,16
+9,Stuorajavri,Alta,native,21,10,35
+10,Tana,Tana,native,25,6,7
+11,Asdøltjern,Lier,native,40,0,0
+12,Sagelva,Åros,native,54,1,1
+13,Fiskebekktjern,Trysil,native,20,0,0
+14,Landsjøen,Trysil,native,17,0,0
+15,Ørteren,Hallingdal,introduced,20,5,11
+16,Strandavatn,Hallingdal,introduced,33,14,32
+17,Stolsvatnet,Hallingdal,introduced,60,35,129
+18,Hustjern,Hallingdal,introduced,16,5,6
+19,Hallingsdalselva,Hallingdal,introduced,22,10,18
+20,Tisleia,Begna,introduced,40,15,36
+21,Bygdin,Vinstra,introduced,36,5,6
+22,Vinstri,Vinstra,introduced,28,18,20
+23,Vinstervatna Ø,Vinstra,introduced,122,11,14
+24,Birisjøen,Sjoa,introduced,21,10,12
+25,Otta,Otta,introduced,8,8,21
+26,Mjåvatn,Tovdal,introduced,18,0,0
+27,Totak,Skien,introduced,20,1,1
+28,Møsvatn,Skien,introduced,17,0,0
+29,Follsjå,Skien,introduced,15,0,0
+30,Stigstuv,Numedal,introduced,52,0,0
+31,Lægreid,Hallingdal,introduced,54,0,0
+32,Tunhovd,Numedal,introduced,33,1,1
+33,Kippesjøen,Etna,introduced,17,0,0
+34,Heggefjorden,Begna,introduced,25,4,4
+35,Vinstrervana V,Vinstra,introduced,44,0,0
+36,Grovi,Otta,introduced,20,1,1
+37,Jølstervatn,Jølster,introduced,38,0,0
+38,Lesjaskogsvatn,Gubransdal,introduced,16,2,2
+39,Glasåtjhern,Glomma,introduced,10,0,0
+40,Essandsjøen,Nea,introduced,30,3,3
+41,Risvatnet,Inna,introduced,20,0,0
+42,Limingen,Namsen,introduced,20,0,0
+43,Store Majavatn,Vefsna,introduced,16,0,0

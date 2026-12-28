@@ -1,0 +1,132 @@
+{
+ "study": "pettersen2016",
+ "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
+ "date": "2026-12-27",
+ "prompt_sha256": "b2a6a077e099",
+ "quotes_not_found_first_try": 0,
+ "passages": [
+  {
+   "dimension": "H",
+   "summary": "The hypothesis is defined as introduced species losing some of their natural enemies, such as pathogens and parasites, in the new environment.",
+   "quote": "introduced species lose some of their natural enemies such as pathogens and parasites in the new environment",
+   "pdf_page": 2
+  },
+  {
+   "dimension": "H",
+   "summary": "The assumed mechanism is a fitness advantage: energy not spent on responding to parasites goes to growth and reproduction.",
+   "quote": "This will provide a fitness advantage as less energy is used to respond to the parasites and more can be allocated to growth and reproduction.",
+   "pdf_page": 2
+  },
+  {
+   "dimension": "H",
+   "summary": "The authors note that the hypothesis is usually framed as presence or absence of parasite species, which ignores abundance and may make it imprecise.",
+   "quote": "may be imprecise as it usually only considers presence or absence of parasite species",
+   "pdf_page": 9
+  },
+  {
+   "dimension": "O",
+   "summary": "The comparison is between native and introduced populations of the same host species within Norway: 14 native and 29 introduced, 1278 fish.",
+   "quote": "A total of 1278 minnow were randomly sampled from 43 populations (14 native; 29 introduced) during the years of 1997–2003",
+   "pdf_page": 3
+  },
+  {
+   "dimension": "O",
+   "summary": "Besides species diversity, they compare prevalence and intensity of all Gyrodactylus species pooled between native and introduced minnow.",
+   "quote": "tested for variation in prevalence (i.e. presence and absence) and intensity of Gyrodactylus (species pooled) between native and introduced minnow",
+   "pdf_page": 3
+  },
+  {
+   "dimension": "O",
+   "summary": "Parasites are counted only on the caudal fin, which is assumed to represent the whole Gyrodactylus community of the fish.",
+   "quote": "Thus we here assume that parasite counts on the caudal fin are representative for the total Gyrodactylus spp. community.",
+   "pdf_page": 3
+  },
+  {
+   "dimension": "O",
+   "summary": "Species richness is compared with sample-based rarefaction curves that account for unequal numbers of fish sampled per location.",
+   "quote": "These curves allow species richness comparisons among test groups, while accounting for differences between locations in the number of individual minnows sampled",
+   "pdf_page": 7
+  },
+  {
+   "dimension": "C",
+   "summary": "The source populations of the introduced minnow are unknown, so introduced populations cannot be compared directly with their sources.",
+   "quote": "original sources of the introduced minnow populations are unknown, precluding a direct comparison between introduced and source populations",
+   "pdf_page": 3
+  },
+  {
+   "dimension": "C",
+   "summary": "Repeated introductions may have carried the whole parasite fauna along, which could partly explain the similar species in both groups.",
+   "quote": "it is possible that multiple introduction events of minnows into lakes in this study could partly explain the similarity of the Gyrodactylus species fauna we observed in native and introduced minnows",
+   "pdf_page": 9
+  },
+  {
+   "dimension": "C",
+   "summary": "Parasites with a direct life cycle, such as Gyrodactylus, are more likely to be introduced and established than those needing several hosts.",
+   "quote": "Parasites with a lifecycle that requires more than one host will likely have a lower probability of introduction and establishment in a new environment",
+   "pdf_page": 9
+  },
+  {
+   "dimension": "C",
+   "summary": "Lakes lie at different altitudes and so differ in temperature regime, which could influence the results.",
+   "quote": "lakes are situated at different altitudes and thus comprise differential temperature regimes for Gyrodactylus spp.",
+   "pdf_page": 10
+  },
+  {
+   "dimension": "E",
+   "summary": "Main interpretation: the results do not support the hypothesis, because the number of Gyrodactylus species was similar on native and introduced hosts.",
+   "quote": "The observed results do not support the enemy release hypothesis as similar numbers of Gyrodactylus species were observed on native and introduced minnow hosts",
+   "pdf_page": 8
+  },
+  {
+   "dimension": "E",
+   "summary": "Parasite abundance was lower in introduced than in native populations, although the authors describe this as at odds with the hypothesis.",
+   "quote": "The abundance of Gyrodactylus was observed to be lower in introduced minnow compared to native populations in this study.",
+   "pdf_page": 9
+  },
+  {
+   "dimension": "E",
+   "summary": "Among infected minnow, more homozygous hosts carried more Gyrodactylus, in both native and introduced populations.",
+   "quote": "the association of a higher Gyrodactylus infection level in more homozygotic minnow hosts was found for both native and introduced populations",
+   "pdf_page": 9
+  }
+ ],
+ "tests": [
+  {
+   "comparison": "home",
+   "release": "total burden",
+   "measure": "richness",
+   "result": "Predicted mean number of Gyrodactylus species was 4 in native (95 % CI 3.9-4.1) and 4 in introduced populations (3.8-4.2); χ2(1) = 0.029, P = 0.865 (rarefaction, 10 native and 11 introduced populations).",
+   "verdict": "contradict",
+   "quote": "species both in the native (95 % confidence interval: 3.9-4.1) and the introduced populations (3.8-4.2)",
+   "pdf_page": 7
+  },
+  {
+   "comparison": "home",
+   "release": "total burden",
+   "measure": "prevalence",
+   "result": "No significant difference in the probability of infection: χ2(1) = 4.252, P = 0.119 (43 populations, 1278 fish). 3 of 14 native and 12 of 29 introduced populations had no infection. No effect size or confidence interval is given.",
+   "verdict": "neutral",
+   "quote": "The prevalence did not differ between native and introduced minnows",
+   "pdf_page": 7
+  },
+  {
+   "comparison": "home",
+   "release": "total burden",
+   "measure": "abundance",
+   "result": "Mean Gyrodactylus individuals per host in infected populations: native 0.64 ± 1.34 (SD), introduced 0.35 ± 1.58; group effect P = 0.003 (sum of squares 8.84, df 1); whole model χ2(28) = 553.4, P < 0.0001; 880 minnows.",
+   "verdict": "support",
+   "quote": "differed significantly between the native (0.64 ± 1.34, mean ± SD) and introduced (0.35 ± 1.58) minnow groups",
+   "pdf_page": 7
+  },
+  {
+   "comparison": "home",
+   "release": "total burden",
+   "measure": "abundance",
+   "result": "Infected individuals only (21 populations, 253 hosts): the mean number of Gyrodactylus per infected host did not differ between the groups. No means, statistic or P value are reported.",
+   "verdict": "neutral",
+   "quote": "Using only infected individuals, the two minnow groups did not differ in their mean number of Gyrodactylus spp.",
+   "pdf_page": 1
+  }
+ ],
+ "rejected": []
+}

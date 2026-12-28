@@ -1,0 +1,391 @@
+{
+ "total": {
+  "reference_passages": 31,
+  "found": 28,
+  "found_same_text": 22,
+  "found_in_tests": 2,
+  "found_same_point": 4,
+  "paired_with_a_passage": 26,
+  "same_dimension": 22,
+  "extracted_passages": 41,
+  "extra_passages": 15,
+  "reference_tests": 8,
+  "tests_found": 8,
+  "same_verdict": 7,
+  "extra_tests": 1,
+  "quotes_not_found_first_try": 0
+ },
+ "studies": {
+  "pettersen2016": {
+   "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
+   "extracted_passages": 14,
+   "quotes_not_found_first_try": 0,
+   "passages": [
+    {
+     "id": "P-H1",
+     "match": "same text",
+     "extracted": [
+      0
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-H2",
+     "match": "same text",
+     "extracted": [
+      1
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-O1",
+     "match": "same text",
+     "extracted": [
+      4
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-O2",
+     "match": "same text",
+     "extracted": [
+      5
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-C1",
+     "match": "same text",
+     "extracted": [
+      3
+     ],
+     "same_dimension": false
+    },
+    {
+     "id": "P-C2",
+     "match": "same text",
+     "extracted": [
+      7
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-E1",
+     "match": "in tests",
+     "extracted": [],
+     "same_dimension": false
+    },
+    {
+     "id": "P-E2",
+     "match": "in tests",
+     "extracted": [],
+     "same_dimension": false
+    },
+    {
+     "id": "P-E3",
+     "match": "same point",
+     "extracted": [
+      12
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "P-E4",
+     "match": "same text",
+     "extracted": [
+      2
+     ],
+     "same_dimension": false
+    }
+   ],
+   "extra_passages": [
+    6,
+    8,
+    9,
+    10,
+    11,
+    13
+   ],
+   "tests": [
+    {
+     "id": "P1",
+     "test": "home / total burden / richness",
+     "reference": "contradict",
+     "extracted": [
+      "contradict"
+     ],
+     "agree": true
+    },
+    {
+     "id": "P2",
+     "test": "home / total burden / prevalence",
+     "reference": "neutral",
+     "extracted": [
+      "neutral"
+     ],
+     "agree": true
+    },
+    {
+     "id": "P3",
+     "test": "home / total burden / abundance",
+     "reference": "support",
+     "extracted": [
+      "support",
+      "neutral"
+     ],
+     "agree": false
+    }
+   ],
+   "extra_tests": []
+  },
+  "sheath2015": {
+   "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
+   "extracted_passages": 14,
+   "quotes_not_found_first_try": 0,
+   "passages": [
+    {
+     "id": "S-H1",
+     "match": "same text",
+     "extracted": [
+      0
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-H2",
+     "match": "missing",
+     "extracted": [],
+     "same_dimension": false
+    },
+    {
+     "id": "S-O1",
+     "match": "same text",
+     "extracted": [
+      2
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-O2",
+     "match": "same point",
+     "extracted": [
+      3
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-O3",
+     "match": "same text",
+     "extracted": [
+      4
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-O4",
+     "match": "same text",
+     "extracted": [
+      6
+     ],
+     "same_dimension": false
+    },
+    {
+     "id": "S-C1",
+     "match": "missing",
+     "extracted": [],
+     "same_dimension": false
+    },
+    {
+     "id": "S-C2",
+     "match": "same text",
+     "extracted": [
+      8
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-E1",
+     "match": "same point",
+     "extracted": [
+      10
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-E2",
+     "match": "same text",
+     "extracted": [
+      11
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "S-E3",
+     "match": "missing",
+     "extracted": [],
+     "same_dimension": false
+    },
+    {
+     "id": "S-E4",
+     "match": "same text",
+     "extracted": [
+      13
+     ],
+     "same_dimension": true
+    }
+   ],
+   "extra_passages": [
+    1,
+    5,
+    7,
+    9,
+    12
+   ],
+   "tests": [
+    {
+     "id": "S1",
+     "test": "home / original enemies lost / richness",
+     "reference": "support",
+     "extracted": [
+      "support"
+     ],
+     "agree": true
+    },
+    {
+     "id": "S2",
+     "test": "home / total burden / richness",
+     "reference": "neutral",
+     "extracted": [
+      "neutral"
+     ],
+     "agree": true
+    },
+    {
+     "id": "S3",
+     "test": "neighbours / total burden / richness",
+     "reference": "neutral",
+     "extracted": [
+      "neutral"
+     ],
+     "agree": true
+    }
+   ],
+   "extra_tests": []
+  },
+  "taskinen2020": {
+   "produced_by": "claude-opus-5-6 agent inside Claude Code, same prompt and schema, not through the API",
+   "extracted_passages": 13,
+   "quotes_not_found_first_try": 0,
+   "passages": [
+    {
+     "id": "T-H1",
+     "match": "same point",
+     "extracted": [
+      0
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-H2",
+     "match": "same text",
+     "extracted": [
+      1
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-O1",
+     "match": "same text",
+     "extracted": [
+      4
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-O2",
+     "match": "same text",
+     "extracted": [
+      3
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-C1",
+     "match": "same text",
+     "extracted": [
+      6
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-C2",
+     "match": "same text",
+     "extracted": [
+      7
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-E1",
+     "match": "same text",
+     "extracted": [
+      9
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-E2",
+     "match": "same text",
+     "extracted": [
+      10
+     ],
+     "same_dimension": true
+    },
+    {
+     "id": "T-E3",
+     "match": "same text",
+     "extracted": [
+      8
+     ],
+     "same_dimension": false
+    }
+   ],
+   "extra_passages": [
+    2,
+    5,
+    11,
+    12
+   ],
+   "tests": [
+    {
+     "id": "T1",
+     "test": "neighbours / total burden / richness",
+     "reference": "support",
+     "extracted": [
+      "support",
+      "support"
+     ],
+     "agree": true
+    },
+    {
+     "id": "T2",
+     "test": "neighbours / total burden / prevalence",
+     "reference": "support",
+     "extracted": [
+      "support"
+     ],
+     "agree": true
+    }
+   ],
+   "extra_tests": [
+    {
+     "test": "home / original enemies lost / richness",
+     "extracted": [
+      "support",
+      "neutral"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+# The papers are linked in the README, not redistributed here
+papers/*.pdf
+.env
+__pycache__/
+.venv/
+.DS_Store
+.claude/
+# Drafts that are not part of the submission
+design/
+ecoaire-example/
+REVIEW.md

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do invaders leave their enemies behind?</title>
+<meta name="description" content="Three freshwater studies tested the enemy release hypothesis and did not agree. See what each one asked, counted and found, with the exact passages.">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/style.css">
+<script type="module" src="site/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#compare">Skip to the comparison</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1a12" stop-opacity=".42"/>
+      <stop offset=".3" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1a12" stop-opacity=".3"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="sky">
+  <nav aria-label="Sections">
+    <a href="#compare">Compare</a><a href="#why">Why they differ</a><a href="#ask">Ask</a><a href="#about">About</a>
+  </nav>
+  <div class="intro">
+    <h1>Do invaders leave their enemies behind?</h1>
+    <p>When a fish or a mussel is moved to a new lake, many of its parasites may stay behind. The <b>enemy release hypothesis</b> says this is one reason why newcomers do so well.</p>
+    <p>Three studies tested it. They did not agree, because they did not ask the same question.</p>
+    <a class="start" href="#compare">Compare the three studies</a>
+  </div>
+  <div id="shore" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="compare" class="compare">
+    <h2>Three studies compared</h2>
+    <p class="lead">A <b>newcomer</b> is an animal that people moved to a new place. A <b>local</b> has always lived there. Choose any box to see the passage in the paper.</p>
+    <div id="table"><p>Loading the studies. If this text stays, open the page through a web server and not as a file.</p></div>
+  </section>
+
+  <section id="why" class="why">
+    <h2>Why they do not agree</h2>
+    <p class="lead">Two things differ between the studies: what they took the hypothesis to mean, and how they counted. The two are easy to confuse.</p>
+    <div id="meaning" class="part"></div>
+    <div id="measurement" class="part"></div>
+  </section>
+
+  <section id="ask" class="ask">
+    <h2 class="small">Now ask your own question. Change the yellow parts, and the studies answer.</h2>
+    <p class="question">Do newcomers have fewer
+      <select id="measure" aria-label="What is counted"></select>
+      than <span><select id="comparison" aria-label="Compared with whom"></select>?</span></p>
+    <div id="answers" aria-live="polite"></div>
+    <h3>Every question at a glance</h3>
+    <p>Each mark is one test. Choose a box to see it above.</p>
+    <div id="grid"></div>
+  </section>
+</main>
+
+<div id="bed" aria-hidden="true"></div>
+<footer id="about" class="about">
+  <section>
+    <h2>What Hi Knowledge says</h2>
+    <p><a href="https://v2020.hi-knowledge.org/invasion-biology/">Hi Knowledge</a> maps the hypotheses of invasion biology. Its <a href="https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Enemy_release.xlsx">list of studies</a> also separates a comparison with home from one with native neighbours.</p>
+    <dl id="hik"></dl>
+  </section>
+  <section>
+    <h2>Words used here</h2>
+    <dl id="words"></dl>
+  </section>
+  <section>
+    <h2>How this was made</h2>
+    <p>A language model read the three papers and copied out the passages in a fixed structure. A program then checked that every quote is on the page given. “Yes”, “no” and “unclear” are this project’s reading of the reported numbers, and can differ from the authors’ own conclusion.</p>
+    <p>Claude (Anthropic) was used for the extraction, the checks, the texts, the drawings and the code. The method, its evaluation and its limits are described in the README of the repository.</p>
+  </section>
+  <section class="wide">
+    <h2>The papers</h2>
+    <ul id="papers"></ul>
+  </section>
+</footer>
+
+<dialog id="source" aria-labelledby="source-title">
+  <header><h2 id="source-title"></h2><button type="button" id="close">Close</button></header>
+  <div id="source-body"></div>
+</dialog>
+<noscript><p class="noscript">This page needs JavaScript to show the studies.</p></noscript>
+</body>
+</html>
