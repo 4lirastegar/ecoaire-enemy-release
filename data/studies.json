@@ -1,6 +1,11 @@
 {
  "hypothesis": {
   "name": "Enemy release hypothesis",
+  "definition": "A reduced pressure by enemies in the non-native range contributes to invasion success.",
+  "definition_source": {
+   "short": "Heger et al. 2024",
+   "url": "https://doi.org/10.3897/rio.10.e107393"
+  },
   "source": "https://v2020.hi-knowledge.org/invasion-biology/",
   "annotations": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Enemy_release.xlsx"
  },

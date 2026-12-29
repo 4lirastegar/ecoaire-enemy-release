@@ -2,7 +2,7 @@
 import { COUNTS, DIFFERENCES, STUDIES, WHOM } from "../content.js";
 import { data, tests } from "../data.js";
 import { ANIMALS } from "../drawings.js";
-import { $, choices, esc, onChoice, sourceButton, verdict } from "../parts.js";
+import { $, choices, esc, onChoice, sourceButton, verdict, warning } from "../parts.js";
 
 const place = (look, x, y, width, extra = "") =>
   `<g class="animal ${look} ${extra}" transform="translate(${x} ${y}) scale(${width / 600})">${ANIMALS[look]}</g>`;
@@ -52,6 +52,7 @@ function group(id, name, value) {
 function showCount(id) {
   $("count").innerHTML = `<p class="unit">${COUNTS[id].unit}</p><div class="groups">${tests[id].plain.rows.map(([name, value]) => group(id, name, value)).join("")}</div>
     <p class="result">Did the newcomers have fewer? ${verdict(tests[id].verdict)}</p>
+    ${warning(tests[id].plain.warning)}
     <p>${esc(tests[id].plain.text)} ${sourceButton(tests[id].claims, `The minnow: ${COUNTS[id].label.toLowerCase()}`)}</p>`;
 }
 

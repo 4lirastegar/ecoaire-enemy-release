@@ -2,7 +2,7 @@
 import { COMPARISONS, MEASURES, NOT_TESTED, STUDIES, VERDICT } from "../content.js";
 import { data, tests } from "../data.js";
 import { animal } from "../drawings.js";
-import { $, esc, sourceButton, verdict } from "../parts.js";
+import { $, esc, sourceButton, verdict, warning } from "../parts.js";
 
 const options = (list) => Object.entries(list).map(([key, item]) => `<option value="${key}">${item.label}</option>`).join("");
 const gap = (measure, comparison) => NOT_TESTED[`${measure} ${comparison}`];
@@ -18,13 +18,14 @@ function bars({ rows, unit, note }) {
 
 function answerCard(test) {
   const { look, name } = STUDIES[test.study];
-  const { text, rows, unit, note } = test.plain;
+  const { text, rows, unit, note, warning: remark } = test.plain;
   return `<article class="answer ${test.verdict}">
     ${animal(look)}
     <h3>${VERDICT[test.verdict]}</h3>
     <p class="who">${name} <small>${esc(data.studies[test.study].short)}</small></p>
     <p class="plain">${text}</p>
     ${rows ? bars({ rows, unit, note }) : ""}
+    ${warning(remark)}
     ${sourceButton(test.claims, `${name}: numbers and passage`, test.id)}
   </article>`;
 }

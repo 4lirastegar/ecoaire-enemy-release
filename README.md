@@ -4,7 +4,9 @@
 
 When people move a fish or a mussel to a new lake, many of its parasites may stay
 behind. The **enemy release hypothesis** says this is one reason why newcomers do
-so well. Three freshwater studies tested it, and they did not agree.
+so well. Researchers define it as: "A reduced pressure by enemies in the non-native
+range contributes to invasion success" ([Heger et al. 2024](https://doi.org/10.3897/rio.10.e107393)).
+Three freshwater studies tested it, and they did not agree.
 
 This project asks why. The short answer: they did not ask the same question.
 
@@ -16,7 +18,8 @@ Start with the minnows of Pettersen et al., who studied native and introduced
 populations in Norway. Do the newcomers have fewer parasites?
 
 - Count the parasite **species**: no. Both groups carry an estimated four.
-- Count the parasites on **each fish**: yes, 0.35 against 0.64.
+- Count the parasites on **each fish**: yes, 0.35 against 0.64, though the 0.35 is
+  uncertain (see [Limits](#methodology)).
 - Look at **infected fish only**: no difference again.
 
 The question never changed, only the way of counting. This is a difference in
@@ -185,6 +188,11 @@ the papers were collected, so the PDFs come from the open copies linked here.
   Riccardi N (2020) Parasites in sympatric populations of native and invasive
   freshwater bivalves. Hydrobiologia 848:3167–3178.
   [Open copy](https://dspace.emu.ee/items/766470c3-755f-4c98-ab39-8c7b76f5aa6e) · [doi:10.1007/s10750-020-04284-0](https://doi.org/10.1007/s10750-020-04284-0)
+
+The definition of the hypothesis comes from: Heger T, Jeschke JM, Bernard-Verdier M,
+Musseau CL, Mietchen D (2024) Hypothesis Description: Enemy Release Hypothesis.
+Research Ideas and Outcomes 10: e107393.
+[doi:10.3897/rio.10.e107393](https://doi.org/10.3897/rio.10.e107393)
 
 ## Licence
 

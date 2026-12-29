@@ -11,6 +11,9 @@ export const esc = (text) => String(text).replace(/[&<>"]/g, (ch) => ENTITIES[ch
 /** The coloured mark with its word: Yes, No or Unclear. */
 export const verdict = (value) => `<span class="verdict">${sign(value)}${VERDICT[value]}</span>`;
 
+/** A remark on a number that must not be read without it. */
+export const warning = (text) => (text ? `<p class="warning"><b>Take care.</b> ${esc(text)}</p>` : "");
+
 /** A button that opens the passages behind a statement, or behind one test. sources.js reads the attributes. */
 export const sourceButton = (ids, title, test) =>
   `<button type="button" class="more" data-claims="${ids.join(" ")}" data-title="${esc(title)}" ${test ? `data-test="${test}"` : ""}>${

@@ -1,6 +1,6 @@
 // The panel with the exact passages, each one marked on the page of the paper.
 import { claims, data, places, tests } from "../data.js";
-import { $, esc } from "../parts.js";
+import { $, esc, warning } from "../parts.js";
 
 function page(id, label) {
   const { picture, ratio, boxes } = places[id];
@@ -27,7 +27,7 @@ function passage(id) {
 }
 
 function numbers({ result, note, caveat }) {
-  return `<p class="numbers">${esc(result)}</p>${note ? `<p>${esc(note)}</p>` : ""}${caveat ? `<p><b>Take care.</b> ${esc(caveat)}</p>` : ""}`;
+  return `<p class="numbers">${esc(result)}</p>${note ? `<p>${esc(note)}</p>` : ""}${warning(caveat)}`;
 }
 
 /** Scroll every page picture to its first marked line. */

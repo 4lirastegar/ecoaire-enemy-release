@@ -6,7 +6,7 @@ export const VERDICT = { support: "Yes", contradict: "No", neutral: "Unclear" };
 export const MEASURES = {
   kinds: { label: "kinds of parasite", tests: ["P1", "S2", "S3", "T1"] },
   original: { label: "original parasites", tests: ["S1"] },
-  infected: { label: "infected animals", tests: ["P2", "T2"] },
+  infected: { label: "infections", tests: ["P2", "T2"] },
   load: { label: "parasites per animal", tests: ["P3"] },
 };
 

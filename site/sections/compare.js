@@ -27,6 +27,8 @@ function cell(key, dimension) {
 }
 
 export function drawCompare() {
+  const { definition, definition_source: source } = data.hypothesis;
+  $("definition").innerHTML = `“${esc(definition)}” <a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.short)}</a>`;
   const keys = Object.keys(STUDIES);
   $("table").innerHTML = `<table>
     <thead><tr><td></td>${keys.map((key) => `<th scope="col">

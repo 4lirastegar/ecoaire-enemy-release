@@ -4,7 +4,7 @@
    "H": "Newcomers lose some of their enemies. That leaves more energy for growing and breeding.",
    "O": "Newcomers against the same fish in its native waters. Counted: kinds of parasite, infected fish and parasites per fish.",
    "C": "Norway, 1997–2003. 1278 fish from 43 populations: 14 native and 29 introduced. The newcomers live mainly in the mountains, and nobody knows which waters they came from.",
-   "E": "The same number of kinds, but fewer parasites per fish."
+   "E": "The same number of kinds, but fewer parasites per fish. How many fewer is uncertain."
   },
   "sheath2015": {
    "H": "Losing parasites helps a newcomer to settle and spread.",
@@ -119,7 +119,8 @@
      ]
     ],
     "unit": "",
-    "note": "Parasites per fish, in populations with infected fish"
+    "note": "Parasites per fish, in populations with infected fish",
+    "warning": "The paper prints 0.35, but its own Table 1 gives 0.58. That is still below 0.64, but much closer."
    }
   },
   {
@@ -221,7 +222,7 @@
    ],
    "caveat": "Only just below 0.05.",
    "plain": {
-    "text": "Infection was more common in local mussels. The result is only just statistically significant.",
+    "text": "Infections were more common in local mussels. The result is only just statistically significant.",
     "rows": [
      [
       "Locals",
@@ -233,7 +234,8 @@
      ]
     ],
     "unit": " %",
-    "note": "Shares infected with each parasite, added up, so the sum can pass 100 %"
+    "note": "Shares infected with each parasite, added up",
+    "warning": "These are not shares of infected mussels. The study added up the share infected with each parasite, so one mussel can count more than once."
    }
   }
  ],
