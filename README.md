@@ -157,6 +157,7 @@ python3 -m review                 # build the website data from the extraction
 
 Building an extraction pipeline was my idea. I made the decisions about how to
 build it and how to evaluate it, and the same goes for the website.
+Claude suggested the hypothesis and the three papers, and I accepted them.
 
 Claude (Anthropic), working in Claude Code, wrote the code. It also wrote the
 prompts and the texts, made the drawings, ran the extraction and drafted the
