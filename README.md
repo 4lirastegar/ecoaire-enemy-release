@@ -155,14 +155,12 @@ python3 -m review                 # build the website data from the extraction
 
 ## Use of AI
 
-This project was made with Claude (Anthropic), working in Claude Code.
+Building an extraction pipeline was my idea. I made the decisions about how to
+build it and how to evaluate it, and the same goes for the website.
 
-| | Claude | Me |
-|---|---|---|
-| **Hypothesis and papers** | suggested them | accepted them and collected the PDFs |
-| **Extraction** | wrote the prompts, ran the extraction, reviewed it, drafted the answer key | checked the eight main results against the papers, had the website built from the extraction |
-| **Website** | wrote the code and texts, made the drawings | picked the design from several drafts, asked for changes over several rounds |
-| **This README** | wrote it | asked for changes |
+Claude (Anthropic), working in Claude Code, wrote the code. It also wrote the
+prompts and the texts, made the drawings, ran the extraction and drafted the
+answer key.
 
 I checked the main passage behind each of the eight tests against the papers myself.
 The other 38 passages were checked by code and by Claude only; `data.json` marks
